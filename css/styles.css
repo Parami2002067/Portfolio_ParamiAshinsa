@@ -5820,3 +5820,323 @@ copyright{
     }
 
 }
+
+
+/* =========================================
+   PORTFOLIO RESPONSIVE IMPROVEMENTS
+   ========================================= */
+
+/* Prevent horizontal overflow */
+html {
+    width: 100%;
+    overflow-x: clip;
+}
+
+body {
+    width: 100%;
+    overflow-x: clip;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Better flexible layouts */
+.projects-grid,
+.skills-container,
+.certificates-grid,
+.leadership-grid,
+.recognition-grid,
+.analytics-grid {
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+}
+
+/* TABLET */
+@media (max-width: 1024px) {
+
+    .hero {
+        gap: 30px;
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .hero h1 {
+        font-size: clamp(42px, 6vw, 60px);
+    }
+
+    .image-border {
+        width: min(32vw, 320px);
+        height: min(32vw, 320px);
+    }
+
+    .projects,
+    .skills,
+    .contact {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .career-status-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .project-details {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+    /* GENERAL */
+    section {
+        scroll-margin-top: 80px;
+    }
+
+    .navbar {
+        padding: 15px 5%;
+    }
+
+    /* HERO */
+    .hero {
+        min-height: auto;
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 110px 6% 60px;
+        gap: 30px;
+    }
+
+    .hero-content {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero h1 {
+        font-size: clamp(36px, 8vw, 48px);
+    }
+
+    .hero h2 {
+        font-size: clamp(20px, 5vw, 27px);
+        overflow-wrap: anywhere;
+    }
+
+    .description {
+        max-width: 100%;
+        font-size: 14px;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .image-border {
+        width: min(65vw, 260px);
+        height: min(65vw, 260px);
+    }
+
+    .hero-buttons {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .btn {
+        padding: 12px 20px;
+    }
+
+    /* SECTIONS */
+    .about,
+    .skills,
+    .projects,
+    .contact {
+        padding: 65px 6%;
+    }
+
+    .section-title h2 {
+        font-size: 28px;
+    }
+
+    /* GRIDS */
+    .projects-grid,
+    .skills-container,
+    .leadership-grid,
+    .recognition-grid,
+    .analytics-grid,
+    .certificates-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card,
+    .skill-card,
+    .certificate-card,
+    .leadership-card {
+        width: 100%;
+    }
+
+    /* NAVIGATION */
+    .nav-links {
+        gap: 15px;
+    }
+
+    /* PROJECT CASE STUDIES */
+    .project-hero {
+        padding: 110px 6% 35px;
+    }
+
+    .project-title h1 {
+        font-size: clamp(27px, 7vw, 36px);
+        overflow-wrap: anywhere;
+    }
+
+    .project-details {
+        padding: 25px 5% 60px;
+        width: 100%;
+    }
+
+    .block {
+        margin-bottom: 30px;
+    }
+
+    .block h2 {
+        font-size: 20px;
+    }
+
+    .block p,
+    .block li {
+        font-size: 14px;
+    }
+
+    /* TABLES */
+    .ba-table {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+        white-space: nowrap;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .ba-table th,
+    .ba-table td {
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    /* IMAGES */
+    .excel-image img,
+    .output-box img,
+    .block img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* SQL CODE */
+    pre {
+        max-width: 100%;
+        overflow-x: auto;
+        white-space: pre;
+        font-size: 12px;
+    }
+
+    /* MODALS */
+    .modal-content {
+        width: 92%;
+        max-height: 85vh;
+        overflow-y: auto;
+        padding: 18px;
+    }
+
+    /* ETL */
+    .etl-container,
+    .database-group {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .etl-card,
+    .etl-card2 {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .career-status-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .excel-card {
+        padding: 18px;
+    }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 480px) {
+
+    .hero {
+        padding: 100px 5% 45px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .greeting {
+        font-size: 16px;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .image-border {
+        width: 210px;
+        height: 210px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .project-title h1 {
+        font-size: 27px;
+    }
+
+    .project-details {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .block {
+        overflow-wrap: anywhere;
+    }
+
+    .excel-card,
+    .project-card,
+    .skill-card {
+        padding: 18px;
+    }
+}
