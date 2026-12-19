@@ -6140,3 +6140,228 @@ img {
         padding: 18px;
     }
 }
+
+
+/* =====================================
+   DEFECT DETECTION WORKFLOW SHOWCASE
+===================================== */
+
+.workflow-showcase {
+    padding: 35px;
+    overflow: hidden;
+}
+
+.workflow-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-label {
+    display: inline-block;
+    color: #60A5FA;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.workflow-heading h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.workflow-heading p {
+    color: #B8C5D6;
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* Navigation buttons */
+
+.workflow-tabs {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.workflow-tab {
+    padding: 16px 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(96, 165, 250, 0.2);
+    background: rgba(255, 255, 255, 0.035);
+    color: #B8C5D6;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.workflow-tab i {
+    display: block;
+    font-size: 20px;
+    margin-bottom: 9px;
+    color: #60A5FA;
+}
+
+.workflow-tab:hover {
+    background: rgba(59, 130, 246, 0.12);
+    border-color: #3B82F6;
+    transform: translateY(-3px);
+}
+
+.workflow-tab.active {
+    background: linear-gradient(
+        135deg,
+        rgba(37, 99, 235, 0.25),
+        rgba(59, 130, 246, 0.10)
+    );
+    border-color: #3B82F6;
+    color: #FFFFFF;
+    box-shadow: 0 0 18px rgba(59, 130, 246, 0.12);
+}
+
+/* Workflow content panel */
+
+.workflow-panel {
+    display: none;
+    animation: workflowFade 0.4s ease;
+}
+
+.workflow-panel.active {
+    display: block;
+}
+
+.workflow-panel[hidden] {
+    display: none !important;
+}
+
+@keyframes workflowFade {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Workflow description */
+
+.workflow-info {
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.workflow-number {
+    color: #60A5FA;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.workflow-info h3 {
+    font-size: 23px;
+    margin: 12px 0;
+}
+
+.workflow-info p {
+    color: #B8C5D6;
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 850px;
+}
+
+/* Model tags */
+
+.workflow-models {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.workflow-models span {
+    padding: 8px 13px;
+    border-radius: 20px;
+    background: rgba(59, 130, 246, 0.10);
+    border: 1px solid rgba(96, 165, 250, 0.2);
+    color: #93C5FD;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* Workflow diagram */
+
+.workflow-image {
+    padding: 20px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    text-align: center;
+}
+
+.workflow-image img {
+    display: block;
+    width: 100%;
+    max-height: 600px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.workflow-image p {
+    color: #7F91A8;
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+
+    .workflow-tabs {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .workflow-heading h2 {
+        font-size: 25px;
+    }
+
+    .workflow-info h3 {
+        font-size: 20px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .workflow-showcase {
+        padding: 20px;
+    }
+
+    .workflow-tabs {
+        gap: 8px;
+    }
+
+    .workflow-tab {
+        font-size: 11px;
+        padding: 13px 7px;
+    }
+
+    .workflow-info {
+        padding: 18px;
+    }
+
+    .workflow-image {
+        padding: 10px;
+    }
+
+}

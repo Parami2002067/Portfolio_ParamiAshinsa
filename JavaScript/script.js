@@ -689,3 +689,95 @@ if (
     });
 
 }
+
+
+/* =====================================
+   DEFECT DETECTION WORKFLOW TABS
+===================================== */
+
+const workflowTabs = document.querySelectorAll(".workflow-tab");
+const workflowPanels = document.querySelectorAll(".workflow-panel");
+
+if (workflowTabs.length && workflowPanels.length) {
+
+    function showWorkflow(selectedWorkflow) {
+
+        workflowTabs.forEach(tab => {
+
+            const isActive =
+                tab.dataset.workflow === selectedWorkflow;
+
+            tab.classList.toggle("active", isActive);
+
+            tab.setAttribute(
+                "aria-selected",
+                isActive ? "true" : "false"
+            );
+
+            tab.tabIndex = isActive ? 0 : -1;
+
+        });
+
+        workflowPanels.forEach(panel => {
+
+            const isActive =
+                panel.id === `workflow-${selectedWorkflow}`;
+
+            panel.classList.toggle("active", isActive);
+            panel.hidden = !isActive;
+
+        });
+
+    }
+
+    workflowTabs.forEach(tab => {
+
+        tab.addEventListener("click", () => {
+
+            showWorkflow(tab.dataset.workflow);
+
+        });
+
+        // Keyboard accessibility
+        tab.addEventListener("keydown", event => {
+
+            const currentIndex =
+                Array.from(workflowTabs).indexOf(tab);
+
+            let nextIndex = currentIndex;
+
+            if (event.key === "ArrowRight") {
+                nextIndex = (currentIndex + 1) % workflowTabs.length;
+            }
+
+            else if (event.key === "ArrowLeft") {
+                nextIndex =
+                    (currentIndex - 1 + workflowTabs.length) %
+                    workflowTabs.length;
+            }
+
+            else if (event.key === "Home") {
+                nextIndex = 0;
+            }
+
+            else if (event.key === "End") {
+                nextIndex = workflowTabs.length - 1;
+            }
+
+            else {
+                return;
+            }
+
+            event.preventDefault();
+
+            workflowTabs[nextIndex].focus();
+
+            showWorkflow(
+                workflowTabs[nextIndex].dataset.workflow
+            );
+
+        });
+
+    });
+
+}

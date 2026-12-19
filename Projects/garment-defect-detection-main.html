@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Academic research project on a deep learning-based computer vision system for garment defect detection.">
+    <title>Garment Defect Detection | Parami Portfolio</title>
+
+    
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="nav-left">
+        <a href="../index.html#projects" class="back-btn" aria-label="Back to projects">
+            <i class="fas fa-arrow-left"></i>
+        </a>
+        <div class="logo"><a href="../index.html">Parami<span>.</span></a></div>
+    </div>
+    <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html#projects">Projects</a></li>
+    </ul>
+</header>
+
+<section class="project-hero">
+    <div class="project-title">
+        <h1>Garment Defect Detection System</h1>
+        <p>Deep Learning | Computer Vision | Academic Research</p>
+    </div>
+</section>
+
+<main class="project-details">
+
+    <div class="block">
+        <h2>Project Overview</h2>
+        <p>
+            <strong>Deep Learning-Based Computer Vision System for Garment Defect Detection</strong>
+            is a final-year group research project that explores the use of deep learning
+            and computer vision to identify selected defects in garments. The research
+            focuses on short-sleeved shirts and investigates how image-based analysis can
+            support the garment quality inspection process.
+        </p>
+        <p>
+            The project covers the research problem, dataset preparation, model development
+            and evaluation, and exploration of a camera-based prototype. This page presents
+            the overall research project, its technical direction, and my involvement as
+            the team leader.
+        </p>
+    </div>
+
+    <div class="block">
+        <h2>Project Information</h2>
+        <p><strong>Project type:</strong> Final-Year Group Research Project</p>
+        <p><strong>Research status:</strong> Research Completed</p>
+        <p><strong>My involvement:</strong> Team Leader</p>
+        <p><strong>Research area:</strong> Deep Learning and Computer Vision</p>
+        <p><strong>Target garment:</strong> Short-sleeved shirts</p>
+    </div>
+
+    <div class="block">
+        <h2>Background and Motivation</h2>
+        <p>
+            Garment quality inspection involves examining products to identify defects
+            that may affect their quality. Visual inspection is an important part of this
+            process, while manual examination can be influenced by factors such as human
+            subjectivity, fatigue and differences in inspection decisions.
+        </p>
+        <p>
+            Through academic research, the team identified an opportunity to investigate
+            computer vision as a supporting approach for detecting selected garment
+            defects. The project therefore explores whether a deep learning model can
+            analyse garment images and highlight defect patterns for further review.
+        </p>
+        <p><em>Research context: The problem was identified through academic research.
+            This project description does not claim that the team conducted factory
+            observations or interviews with garment-industry stakeholders.</em></p>
+    </div>
+
+    <div class="block">
+        <h2>Research Problem</h2>
+        <p>
+            Identifying garment defects through visual inspection requires careful
+            examination. This research investigates an image-based deep learning approach
+            that can recognise selected defect categories in short-sleeved shirt images
+            and provide model predictions that can be evaluated.
+        </p>
+    </div>
+
+    <div class="block">
+        <h2>Research Objectives</h2>
+        <ul>
+            <li>Investigate the application of deep learning and computer vision to garment defect detection.</li>
+            <li>Develop a model-based approach for identifying the selected defect categories.</li>
+            <li>Prepare image samples to support model development and evaluation.</li>
+            <li>Evaluate the model using relevant performance measures.</li>
+            <li>Examine the potential of the proposed approach as a support tool for garment inspection.</li>
+        </ul>
+    </div>
+
+    <div class="block">
+        <h2>Target Defect Categories</h2>
+        <p>
+            The research focuses on four selected defect categories in short-sleeved shirts:
+        </p>
+        <table class="ba-table">
+            <tr>
+                <th>Defect category</th>
+                <th>Detection focus</th>
+            </tr>
+            <tr>
+                <td>Broken Stitch</td>
+                <td>Identifying broken or irregular stitching patterns.</td>
+            </tr>
+            <tr>
+                <td>Missing Button and button alignment defects</td>
+                <td>Identifying a missing buttons and button alignment defects in an expected garment position.</td>
+            </tr>
+            <tr>
+                <td>Missing Label</td>
+                <td>Recognising the label-related category represented in the research dataset.</td>
+            </tr>
+            <tr>
+                <td>Colour Imbalance</td>
+                <td>Identifying colour inconsistency within the garment image.</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="block">
+        <h2>Research Scope</h2>
+        <table class="ba-table">
+            <tr>
+                <th>Included in the research</th>
+                <th>Outside the current research scope</th>
+            </tr>
+            <tr>
+                <td>Short-sleeved shirt images</td>
+                <td>All garment types and styles</td>
+            </tr>
+            <tr>
+                <td>Four selected defect categories</td>
+                <td>Every possible garment defect</td>
+            </tr>
+            <tr>
+                <td>Image-based defect detection</td>
+                <td>Fully automated factory operations</td>
+            </tr>
+            <tr>
+                <td>Deep learning model development and evaluation</td>
+                <td>Enterprise-wide quality management implementation</td>
+            </tr>
+            <tr>
+                <td>Camera-based prototype exploration</td>
+                <td>Large-scale commercial deployment</td>
+            </tr>
+        </table>
+        <br><br>
+
+    <div class="block">
+        <h2>Proposed System Workflow</h2>
+        <p>
+            The research explores an image-based workflow in which a garment image is
+            captured and analysed by a trained deep learning model.
+        </p>
+        <ol>
+            <li>Prepare and present the short-sleeved shirt for image capture.</li>
+            <li>Capture an image of the garment using a camera.</li>
+            <li>Provide the image to the computer vision model.</li>
+            <li>Analyse the image to identify the selected defect categories.</li>
+            <li>Generate model predictions for review and evaluation.</li>
+        </ol>
+        <br><br>
+
+    <div class="block">
+        <h2>Dataset and Model Development</h2>
+        <p>
+            Image samples of short-sleeved shirts form the basis of the model development
+            and evaluation work. The dataset represents the selected defect categories
+            and is used to investigate the model's ability to recognise relevant visual
+            patterns.
+        </p>
+        <p>
+            The technical work includes preparing image data, developing and testing the
+            deep learning approach, reviewing prediction outputs and evaluating model
+            performance. 
+        </p>
+    </div>
+
+    <div class="block">
+        <h2>Model Evaluation</h2>
+        <p>
+            Model performance is assessed using evaluation measures relevant to object
+            detection and classification performance.
+        </p>
+        <ul>
+            <li><strong>Precision:</strong> Indicates how many predicted detections are correct.</li>
+            <li><strong>Recall:</strong> Indicates how many of the relevant defects are detected.</li>
+            <li><strong>F1-score:</strong> Combines precision and recall into a single measure.</li>
+            <li><strong>mAP@50:</strong> Measures mean average precision at an intersection-over-union threshold of 0.50.</li>
+            <li><strong>mAP@50–95:</strong> Measures mean average precision across a range of intersection-over-union thresholds.</li>
+        </ul>
+        
+    </div>
+
+    <div class="block">
+        <h2>Prototype Exploration</h2>
+        <p>
+            A camera-based prototype was explored as part of the research to investigate
+            image capture as an input to the garment defect detection process. The
+            prototype work connects the computer vision model with a practical image
+            acquisition concept.
+        </p>
+        
+        <!-- Add verified prototype photographs here when available.
+        <div class="excel-image">
+            <img src="../images/garment-defect/prototype.jpg"
+                 alt="Camera-based garment defect detection prototype">
+        </div>
+        -->
+    </div>
+
+    <div class="block">
+        <h2>Research Evidence</h2>
+        <p>
+            The following evidence can be added to demonstrate the work completed during
+            the research project:
+        </p>
+        <ul>
+            <li><strong>Dataset samples:</strong> representative images from the dataset.</li>
+            <li><strong>Model predictions:</strong> screenshots showing actual prediction outputs.</li>
+            <li><strong>Evaluation results:</strong> verified performance metrics, charts and tables.</li>
+            <li><strong>Prototype:</strong> photographs of the camera-based prototype.</li>
+            <li><strong>Research documentation:</strong> the completed research report, if it is approved for public sharing.</li>
+        </ul>
+
+        <br><br>
+        
+        <h2>Full System Workflow</h2>
+        <div class="excel-image">
+            <img src="../images/garment-defect/fullWorkflow.png"
+                 alt="Actual model prediction for a garment defect">
+        </div>
+
+       
+    </div>
+
+       
+    </div>
+
+
+<!-- MODEL WORKFLOW SHOWCASE -->
+<section class="block workflow-showcase" id="model-workflows">
+
+    <div class="workflow-heading">
+        <!--<span class="section-label">MODEL DEVELOPMENT</span>-->
+        <h2>Defect Detection Workflows</h2>
+        <p>
+            Explore the four AI-based approaches developed to identify
+            different types of garment defects.
+        </p>
+    </div>
+
+    <!-- Workflow Navigation Buttons -->
+    <div class="workflow-tabs" role="tablist"
+         aria-label="Defect detection workflows">
+
+        <button class="workflow-tab active"
+                id="tab-stitch"
+                role="tab"
+                aria-selected="true"
+                aria-controls="workflow-stitch"
+                data-workflow="stitch">
+            <i class="fas fa-cut"></i>
+            Broken Stitch
+        </button>
+
+        <button class="workflow-tab"
+                id="tab-button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="workflow-button"
+                data-workflow="button"
+                tabindex="-1">
+            <i class="fas fa-shirt"></i>
+            Button Inspection
+        </button>
+
+        <button class="workflow-tab"
+                id="tab-label"
+                role="tab"
+                aria-selected="false"
+                aria-controls="workflow-label"
+                data-workflow="label"
+                tabindex="-1">
+            <i class="fas fa-tags"></i>
+            Label Detection
+        </button>
+
+        <button class="workflow-tab"
+                id="tab-colour"
+                role="tab"
+                aria-selected="false"
+                aria-controls="workflow-colour"
+                data-workflow="colour"
+                tabindex="-1">
+            <i class="fas fa-palette"></i>
+            Colour Imbalance
+        </button>
+
+    </div>
+
+
+    <!-- WORKFLOW 01: BROKEN STITCH -->
+    <div class="workflow-panel active"
+         id="workflow-stitch"
+         role="tabpanel"
+         aria-labelledby="tab-stitch">
+
+        <div class="workflow-info">
+            <span class="workflow-number">01 / 04</span>
+            <h3>Broken-Stitch Detection</h3>
+
+            <p>
+                An ensemble-based deep learning approach combines
+                predictions from MobileNetV2, EfficientNetB0 and
+                Vision Transformer models to identify broken-stitch
+                defects in garment images.
+            </p>
+
+            <div class="workflow-models">
+                <span>MobileNetV2</span>
+                <span>EfficientNetB0</span>
+                <span>Vision Transformer</span>
+                <span>Weighted Ensemble</span>
+            </div>
+        </div>
+
+        <div class="workflow-image">
+            <img src="../images/garment-defect/brokenStitches.png"
+                 alt="Broken stitch detection model workflow">
+            <p>Figure 01 — Broken-stitch detection workflow</p>
+        </div>
+
+    </div>
+
+
+    <!-- WORKFLOW 02: BUTTON INSPECTION -->
+    <div class="workflow-panel"
+         id="workflow-button"
+         role="tabpanel"
+         aria-labelledby="tab-button"
+         hidden>
+
+        <div class="workflow-info">
+            <span class="workflow-number">02 / 04</span>
+            <h3>Missing Button & Alignment Detection</h3>
+
+            <p>
+                A hybrid inspection approach uses YOLO-based button
+                localisation followed by geometric analysis to identify
+                missing buttons and button misalignment.
+            </p>
+
+            <div class="workflow-models">
+                <span>YOLO</span>
+                <span>Button Localisation</span>
+                <span>Geometric Analysis</span>
+                <span>Defect Classification</span>
+            </div>
+        </div>
+
+        <div class="workflow-image">
+            <img src="../images/garment-defect/missingButton.png"
+                 alt="Missing button and alignment detection workflow">
+            <p>Figure 02 — Button inspection workflow</p>
+        </div>
+
+    </div>
+
+
+    <!-- WORKFLOW 03: LABEL DETECTION -->
+    <div class="workflow-panel"
+         id="workflow-label"
+         role="tabpanel"
+         aria-labelledby="tab-label"
+         hidden>
+
+        <div class="workflow-info">
+            <span class="workflow-number">03 / 04</span>
+            <h3>Missing-Label Detection</h3>
+
+            <p>
+                A two-model YOLO-based approach combines a general
+                label detector with a specialist size-label detector
+                to identify label presence and relevant label categories.
+            </p>
+
+            <div class="workflow-models">
+                <span>YOLO11n</span>
+                <span>YOLO11s</span>
+                <span>General Detection</span>
+                <span>Specialist Detection</span>
+            </div>
+        </div>
+
+        <div class="workflow-image">
+            <img src="../images/garment-defect/missingLabel.png"
+                 alt="Missing label detection model workflow">
+            <p>Figure 03 — Label detection workflow</p>
+        </div>
+
+    </div>
+
+
+    <!-- WORKFLOW 04: COLOUR IMBALANCE -->
+    <div class="workflow-panel"
+         id="workflow-colour"
+         role="tabpanel"
+         aria-labelledby="tab-colour"
+         hidden>
+
+        <div class="workflow-info">
+            <span class="workflow-number">04 / 04</span>
+            <h3>Colour-Imbalance Detection</h3>
+
+            <p>
+                A comparative deep learning approach evaluates
+                ResNet50 and DenseNet121 for identifying colour
+                imbalance in garment images. ResNet50 was selected
+                as the final model.
+            </p>
+
+            <div class="workflow-models">
+                <span>ResNet50</span>
+                <span>DenseNet121</span>
+                <span>Model Comparison</span>
+                <span>Final Model: ResNet50</span>
+            </div>
+        </div>
+
+        <div class="workflow-image">
+            <img src="../images/garment-defect/colorImbalance.png"
+                 alt="Colour imbalance detection model workflow">
+            <p>Figure 04 — Colour imbalance detection workflow</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <div class="block">
+        <h2>My Role as Team Leader</h2>
+        <p>
+            I participated in this group research project as the team leader. My role
+            included coordinating the team's research activities, supporting collaboration
+            and monitoring progress towards the project deliverables.
+        </p>
+        <ul>
+            <li>Coordinating team activities and communication.</li>
+            <li>Supporting task distribution and monitoring project progress.</li>
+            <li>Helping the team stay aligned with the research objectives and planned work.</li>
+            <li>Coordinating research documentation and project deliverables.</li>
+        </ul>
+        <p>
+            The technical contributions of each team member will be described separately
+            and accurately in the final project documentation.
+        </p>
+    </div>
+
+
+
+    <div class="block">
+        <h2>Key Outcomes and Learning</h2>
+        <ul>
+            <li>Gained experience in an applied deep learning and computer vision research project.</li>
+            <li>Developed an understanding of image-based garment defect detection.</li>
+            <li>Worked with model predictions and performance evaluation measures.</li>
+            <li>Explored the connection between a trained model and a camera-based prototype.</li>
+            <li>Strengthened teamwork, coordination and research documentation skills through the team leader role.</li>
+        </ul>
+    </div>
+
+    <div class="project-buttons">
+        <a href="https://github.com/Ishini01/garment_defect_system"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="project-btn primary-btn">
+        <i class="fab fa-github"></i>
+        View Project on GitHub
+    </a>
+    <a href="../index.html#projects" class="project-btn primary-btn">Back to Projects</a>
+    </div>
+
+</main>
+
+<footer class="footer">
+    <div class="footer-content">
+        <h3>Parami Ashinsa</h3>
+        <p>ICT Undergraduate | Aspiring Business & Data Analyst</p>
+        <div class="footer-socials">
+            <a href="https://www.linkedin.com/in/paramiashinsa" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/Parami2002067" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="mailto:ashinsaparami2002@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+        <p class="copyright">© 2026 All Rights Reserved</p>
+    </div>
+</footer>
+
+<script src="../JavaScript/script.js"></script>
+
+</body>
+</html>
