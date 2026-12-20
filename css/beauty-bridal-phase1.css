@@ -772,3 +772,806 @@
     overflow-x: visible;
 }
 
+
+/* ==========================================
+   POWER - INTEREST MATRIX
+   Beauty Bridal Portfolio
+========================================== */
+
+.matrix-wrapper {
+    display: flex;
+    align-items: stretch;
+    gap: 12px;
+    margin: 28px 0 20px;
+}
+
+.matrix-y-label {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #60A5FA;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.matrix-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.matrix-y-high {
+    color: #B8C5D6;
+    font-size: 10px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.power-interest-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+/* QUADRANT CARDS */
+
+.matrix-quadrant {
+    min-width: 0;
+    padding: 20px;
+    border: 1px solid rgba(59, 130, 246, 0.25);
+    border-radius: 12px;
+    background: rgba(16, 22, 47, 0.85);
+    transition: border-color 0.25s ease,
+                transform 0.25s ease;
+}
+
+.matrix-quadrant:hover {
+    border-color: #3B82F6;
+    transform: translateY(-3px);
+}
+
+.quadrant-number {
+    display: block;
+    color: #60A5FA;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 9px;
+}
+
+.matrix-quadrant h3 {
+    color: #ffffff;
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.quadrant-level {
+    display: block;
+    color: #60A5FA;
+    font-size: 11px;
+    margin-bottom: 16px;
+}
+
+.matrix-quadrant p {
+    color: #B8C5D6;
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 15px 0 0 !important;
+}
+
+/* STAKEHOLDER TAGS */
+
+.stakeholder-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.stakeholder-tags span {
+    display: inline-block;
+    max-width: 100%;
+    padding: 7px 10px;
+    border: 1px solid rgba(96, 165, 250, 0.25);
+    border-radius: 6px;
+    background: rgba(59, 130, 246, 0.09);
+    color: #DCEBFF;
+    font-size: 11px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+/* X AXIS */
+
+.matrix-x-label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 12px;
+    color: #60A5FA;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.matrix-x-label span {
+    color: #B8C5D6;
+    font-size: 10px;
+    letter-spacing: 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    .power-interest-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .matrix-quadrant {
+        padding: 17px;
+    }
+
+    .matrix-quadrant h3 {
+        font-size: 16px;
+    }
+
+}
+
+
+/* ==========================================
+   STAKEHOLDER COMMUNICATION PLAN
+========================================== */
+
+.communication-section {
+    width: 100%;
+}
+
+.deliverable-heading {
+    margin-bottom: 30px;
+}
+
+.deliverable-number {
+    display: inline-block;
+    color: #60A5FA;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.deliverable-heading p {
+    color: #B8C5D6;
+    line-height: 1.8;
+    margin-top: 12px;
+    max-width: 850px;
+}
+
+.communication-subtitle {
+    color: #60A5FA;
+    font-size: 19px;
+    margin: 30px 0 18px;
+}
+
+/* Communication table */
+
+.communication-table-wrapper {
+    width: 100%;
+}
+
+.communication-table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+.communication-table th,
+.communication-table td {
+    padding: 15px 12px;
+    text-align: left;
+    vertical-align: top;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+}
+
+.communication-table th {
+    color: #FFFFFF;
+    background: rgba(59, 130, 246, 0.16);
+}
+
+.communication-table td {
+    color: #B8C5D6;
+}
+
+.communication-table th:nth-child(1) {
+    width: 16%;
+}
+
+.communication-table th:nth-child(2) {
+    width: 28%;
+}
+
+.communication-table th:nth-child(3) {
+    width: 22%;
+}
+
+.communication-table th:nth-child(4) {
+    width: 34%;
+}
+
+/* Communication responsibilities */
+
+.communication-responsibilities {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.responsibility-card {
+    background: rgba(59, 130, 246, 0.07);
+    border: 1px solid rgba(96, 165, 250, 0.2);
+    border-radius: 12px;
+    padding: 22px;
+    transition: 0.3s ease;
+}
+
+.responsibility-card:hover {
+    transform: translateY(-4px);
+    border-color: #3B82F6;
+    box-shadow: 0 8px 25px rgba(59, 130, 246, 0.12);
+}
+
+.responsibility-icon {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.responsibility-card h4 {
+    color: #60A5FA;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.responsibility-card p {
+    color: #B8C5D6;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Communication guidelines */
+
+.communication-guidelines {
+    padding-left: 22px;
+}
+
+.communication-guidelines li {
+    color: #B8C5D6;
+    margin-bottom: 12px;
+    line-height: 1.7;
+}
+
+/* Project note */
+
+.communication-note {
+    margin-top: 25px;
+    padding: 18px 20px;
+    background: rgba(59, 130, 246, 0.08);
+    border-left: 4px solid #3B82F6;
+    border-radius: 6px;
+    color: #B8C5D6;
+    line-height: 1.7;
+    font-size: 13px;
+}
+
+.communication-note strong {
+    color: #60A5FA;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+
+    .communication-table,
+    .communication-table tbody,
+    .communication-table tr,
+    .communication-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .communication-table thead {
+        display: none;
+    }
+
+    .communication-table tr {
+        margin-bottom: 18px;
+        padding: 12px;
+        border: 1px solid rgba(96, 165, 250, 0.2);
+        border-radius: 10px;
+        background: rgba(59, 130, 246, 0.05);
+    }
+
+    .communication-table td {
+        display: grid;
+        grid-template-columns: minmax(115px, 38%) minmax(0, 1fr);
+        gap: 10px;
+        padding: 10px 5px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .communication-table td:last-child {
+        border-bottom: none;
+    }
+
+    .communication-table td::before {
+        content: attr(data-label);
+        color: #60A5FA;
+        font-weight: 600;
+    }
+
+    .communication-responsibilities {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 420px) {
+
+    .communication-table td {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+    .communication-subtitle {
+        font-size: 17px;
+    }
+}
+
+
+/* ==========================================
+   REQUIREMENTS ELICITATION PLAN
+========================================== */
+
+.elicitation-section {
+    width: 100%;
+}
+
+.elicitation-subtitle {
+    color: #60A5FA;
+    font-size: 19px;
+    margin: 32px 0 18px;
+}
+
+/* Elicitation objectives */
+
+.elicitation-objectives {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.objective-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 18px;
+    border: 1px solid rgba(96, 165, 250, 0.2);
+    background: rgba(59, 130, 246, 0.06);
+    border-radius: 10px;
+}
+
+.objective-card span {
+    color: #60A5FA;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.objective-card p {
+    color: #B8C5D6;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* Elicitation techniques */
+
+.elicitation-techniques {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.technique-card {
+    padding: 22px;
+    background: rgba(59, 130, 246, 0.06);
+    border: 1px solid rgba(96, 165, 250, 0.2);
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.technique-card:hover {
+    border-color: #3B82F6;
+    transform: translateY(-3px);
+}
+
+.technique-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.technique-number {
+    color: #60A5FA;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.technique-tag {
+    color: #60A5FA;
+    background: rgba(59, 130, 246, 0.13);
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.technique-card h4 {
+    color: #FFFFFF;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.technique-card p {
+    color: #B8C5D6;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.technique-output {
+    padding-top: 13px;
+    margin-top: 15px;
+    border-top: 1px solid rgba(96, 165, 250, 0.15);
+    color: #B8C5D6;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.technique-output strong {
+    color: #60A5FA;
+}
+
+/* Elicitation tables */
+
+.elicitation-table-wrapper {
+    width: 100%;
+}
+
+.elicitation-table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+.elicitation-table th,
+.elicitation-table td {
+    padding: 14px 12px;
+    text-align: left;
+    vertical-align: top;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+}
+
+.elicitation-table th {
+    color: #FFFFFF;
+    background: rgba(59, 130, 246, 0.16);
+}
+
+.elicitation-table td {
+    color: #B8C5D6;
+}
+
+.elicitation-table th:nth-child(1) {
+    width: 23%;
+}
+
+.elicitation-table th:nth-child(2) {
+    width: 28%;
+}
+
+.elicitation-table th:nth-child(3) {
+    width: 49%;
+}
+
+/* Sample elicitation questions */
+
+.elicitation-questions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.question-group {
+    background: rgba(59, 130, 246, 0.06);
+    border: 1px solid rgba(96, 165, 250, 0.2);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.question-group summary {
+    cursor: pointer;
+    padding: 17px 20px;
+    color: #60A5FA;
+    font-weight: 600;
+    font-size: 14px;
+    list-style-position: inside;
+}
+
+.question-group summary:hover {
+    background: rgba(59, 130, 246, 0.1);
+}
+
+.question-group ol {
+    padding: 0 25px 15px 45px;
+    margin: 0;
+}
+
+.question-group li {
+    color: #B8C5D6;
+    font-size: 13px;
+    line-height: 1.8;
+    padding: 5px 0;
+}
+
+/* Assumptions and limitations */
+
+.elicitation-limitations {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.limitation-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    padding: 17px;
+    border: 1px solid rgba(96, 165, 250, 0.2);
+    background: rgba(59, 130, 246, 0.05);
+    border-radius: 10px;
+}
+
+.limitation-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 23px;
+    height: 23px;
+    border-radius: 50%;
+    background: rgba(59, 130, 246, 0.2);
+    color: #60A5FA;
+    font-weight: 700;
+}
+
+.limitation-item strong {
+    display: block;
+    color: #60A5FA;
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.limitation-item p {
+    color: #B8C5D6;
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* Project note */
+
+.elicitation-note {
+    margin-top: 25px;
+    padding: 18px 20px;
+    background: rgba(59, 130, 246, 0.08);
+    border-left: 4px solid #3B82F6;
+    border-radius: 6px;
+    color: #B8C5D6;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.elicitation-note strong {
+    color: #60A5FA;
+}
+
+/* Responsive design */
+
+@media (max-width: 768px) {
+
+    .elicitation-objectives,
+    .elicitation-techniques,
+    .elicitation-limitations {
+        grid-template-columns: 1fr;
+    }
+
+    .elicitation-table,
+    .elicitation-table tbody,
+    .elicitation-table tr,
+    .elicitation-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .elicitation-table thead {
+        display: none;
+    }
+
+    .elicitation-table tr {
+        margin-bottom: 16px;
+        padding: 12px;
+        border: 1px solid rgba(96, 165, 250, 0.2);
+        border-radius: 10px;
+        background: rgba(59, 130, 246, 0.05);
+    }
+
+    .elicitation-table td {
+        display: grid;
+        grid-template-columns: minmax(115px, 35%) minmax(0, 1fr);
+        gap: 10px;
+        padding: 10px 5px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .elicitation-table td:last-child {
+        border-bottom: none;
+    }
+
+    .elicitation-table td::before {
+        content: attr(data-label);
+        color: #60A5FA;
+        font-weight: 600;
+    }
+}
+
+@media (max-width: 420px) {
+
+    .elicitation-table td {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+    .technique-card {
+        padding: 18px;
+    }
+}
+
+
+/* ==========================================
+   COMING UP NEXT
+========================================== */
+
+.coming-next-section {
+    margin-top: 35px;
+    text-align: center;
+}
+
+.coming-next-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.coming-next-label {
+    color: #60A5FA;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.coming-next-section h2 {
+    color: #FFFFFF;
+    font-size: 28px;
+    margin: 12px 0;
+}
+
+.coming-next-description {
+    color: #B8C5D6;
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto 28px;
+}
+
+.coming-next-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    text-align: left;
+    padding: 25px;
+    border: 1px solid rgba(96, 165, 250, 0.3);
+    background: rgba(59, 130, 246, 0.08);
+    border-radius: 14px;
+}
+
+.coming-next-icon {
+    min-width: 55px;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(59, 130, 246, 0.18);
+    color: #60A5FA;
+    border-radius: 12px;
+    font-size: 23px;
+}
+
+.coming-next-details {
+    flex: 1;
+}
+
+.coming-next-phase {
+    color: #60A5FA;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.coming-next-details h3 {
+    color: #FFFFFF;
+    font-size: 17px;
+    margin: 7px 0;
+}
+
+.coming-next-details p {
+    color: #B8C5D6;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.coming-next-status {
+    color: #60A5FA;
+    border: 1px solid rgba(96, 165, 250, 0.4);
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.coming-next-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    color: #B8C5D6;
+    font-size: 12px;
+    margin-top: 22px;
+}
+
+.coming-next-footer i {
+    color: #60A5FA;
+}
+
+@media (max-width: 600px) {
+
+    .coming-next-card {
+        align-items: flex-start;
+        flex-wrap: wrap;
+        padding: 18px;
+    }
+
+    .coming-next-details {
+        flex-basis: calc(100% - 80px);
+    }
+
+    .coming-next-status {
+        margin-left: 75px;
+    }
+
+    .coming-next-section h2 {
+        font-size: 23px;
+    }
+}
+
+

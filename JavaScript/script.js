@@ -786,7 +786,7 @@ if (workflowTabs.length && workflowPanels.length) {
 
 /* ==========================
    PROJECT CARD SCROLL REVEAL
-========================== */
+========================== 
 
 document.documentElement.classList.add("js-reveal");
 
@@ -825,7 +825,53 @@ if ("IntersectionObserver" in window) {
         card.classList.add("is-visible");
     });
 
+}*/
+
+
+/* =====================================
+   PROJECT, SKILLS & CERTIFICATION REVEAL
+===================================== */
+
+document.documentElement.classList.add("js-reveal");
+
+const revealCards = document.querySelectorAll(
+    ".project-card, .skill-card, .certificate-card"
+);
+
+if ("IntersectionObserver" in window) {
+
+    const revealObserver = new IntersectionObserver(
+        (entries, observer) => {
+
+            entries.forEach(entry => {
+
+                if (entry.isIntersecting) {
+
+                    entry.target.classList.add("is-visible");
+
+                    observer.unobserve(entry.target);
+                }
+
+            });
+
+        },
+        {
+            threshold: 0.12
+        }
+    );
+
+    revealCards.forEach(card => {
+        revealObserver.observe(card);
+    });
+
+} else {
+
+    revealCards.forEach(card => {
+        card.classList.add("is-visible");
+    });
+
 }
+
 
 document.addEventListener("DOMContentLoaded", () => {
     const tabs = document.querySelectorAll(".showcase-tab");
