@@ -1,0 +1,1384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+    <title>Camera Rental Management System | Case Study</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/projects.css">
+    <link rel="stylesheet" href="../css/camera-rental.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body class="project-page camera-rental-page">
+
+<!-- HEADER -->
+<header class="navbar">
+    <div class="nav-left">
+
+    <a href="javascript:history.back()" class="back-btn">
+
+        <i class="fas fa-arrow-left"></i>
+
+    </a>
+
+    <div class="logo">
+
+        <a href="../index.html">Parami<span>.</span></a>
+
+    </div>
+
+</div>
+
+    <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html#projects">Projects</a></li>
+    </ul>
+</header>
+
+
+<section class="project-hero project-hero--image camera-rental-project-hero">
+
+    <div class="project-hero__content">
+
+        <p class="project-hero__eyebrow">
+            BUSINESS ANALYSIS CASE STUDY
+        </p>
+
+        <h1>
+            Camera Rental
+            Management System
+        </h1>
+
+        <p class="project-hero__subtitle">
+            A business analysis case study focused on
+            streamlining camera and photography equipment
+            rentals through a structured digital solution.
+        </p>
+
+        <div class="project-hero__tags">
+            <span>Business Analysis</span>
+            <span>Requirements Engineering</span>
+            <span>System Design</span>
+            <span>UML</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTENT -->
+<section class="project-details">
+    <div class="block">
+        <h1>Executive Summary</h1>
+    </div>    
+
+     <div class="block">
+        <h2>Background</h2>
+        <p>
+            Many customers face difficulties when renting cameras and related equipment due to limited 
+            visibility of available equipment, manual booking processes and lack of booking history management.
+        </p>
+    </div>
+
+    <div class="block">
+        <h2>Proposed Solution</h2>
+        <p>
+            A camera rental management system that enables users to browse 
+            available cameras, make bookings, track rental history, and manage reservations through a mobile application.
+        </p>
+    </div>
+
+      <div class="block">
+        <h2>Expected Benefits</h2>
+       <ul>
+            <li>Faster booking process</li>
+            <li>Improved user experience</li>
+            <li>Better inventory management</li>
+            <li>Reduced manual workload</li>
+       </ul>
+    </div>
+
+    <div class="block">
+        <h1>Business Problem</h1>
+    </div>
+
+    <!-- 1. Current challenges -->
+    <div class="block">   
+        <h2>Current Challenges</h2>
+        <ul>
+            <li>Customers need to contact the renter manually</li>
+            <li>Availability information is difficult to update and track</li>
+            <li>Rental records are difficult to track</li>
+            <li>Booking conflicts may occur</li>
+        </ul>
+    </div>
+
+    <!-- 2. Impact-->
+    <div class="block">
+        <h2>Impact</h2>
+        <ul>
+            <li>Time consuming  operations</li>
+            <li>Risks in managing bookings</li>
+            <li>Customer dissatisfaction</li>
+        </ul>
+    </div>
+
+    
+
+    <!-- 3. STAKEHOLDERS -->
+    <div class="block">
+        <h1>Stakeholder Analysis</h1>
+    </div>
+
+    <table class="ba-table">
+        <tr>
+            <th>Stakeholder</th>
+            <th>Role</th>
+        <th>Interest</th>
+        </tr>
+
+        <tr>
+            <td>Rental shop owner</td>
+            <td>Business owner</td>
+            <td><ul><li>Easy management of bookings </li><li>Increased revenue </li></ul></td>
+        </tr>
+
+        <tr>
+            <td>Admin</td>
+            <td>Manage the system</td>
+            <td><ul><li>Efficient operations </li></ul></td>
+        </tr>
+
+        <tr>
+            <td>Customers</td>
+            <td>Rent cameras and other relevant equipment</td>
+            <td><ul><li>Easy booking</li></ul></td>
+        </tr>
+
+    </table>
+    <br>  
+
+    <!-- 4. REQUIREMENTS -->
+
+    <div class="block">
+        <h1>Requirements</h1>
+    </div>
+    <div class="block">
+        <h2>Functional Requirements</h2>
+
+<table class="ba-table">
+
+    <tr>
+        <th>ID</th>
+        <th>Requirement</th>
+    </tr>
+
+    <tr>
+        <td>FR-01</td>
+        <td>User registration</td>
+    </tr>
+
+     <tr>
+        <td>FR-02</td>
+        <td>Validate user data</td>
+    </tr>
+
+    <tr>
+        <td>FR-03</td>
+        <td>Creates user account</td>
+    </tr>
+
+    <tr>
+        <td>FR-04</td>
+        <td>User login</td>
+    </tr>
+
+    <tr>
+        <td>FR-05</td>
+        <td>Validates user login data</td>
+    </tr>
+
+    <tr>
+        <td>FR-06</td>
+        <td>Redirect to home screen</td>
+    </tr>
+
+    <tr>
+        <td>FR-07</td>
+        <td>View camera and relevant equipment</td>
+    </tr>
+
+    <tr>
+        <td>FR-08</td>
+        <td>Check for availability of the equipment</td>
+    </tr>
+
+    <tr>
+        <td>FR-09</td>
+        <td>Search cameras and other equipment</td>
+    </tr>
+
+    <tr>
+        <td>FR-10</td>
+        <td>Allow user to book an equipment</td>
+    </tr>
+
+     <tr>
+        <td>FR-11</td>
+        <td>Booking successful notification</td>
+    </tr>
+
+     <tr>
+        <td>FR-12</td>
+        <td>Save booking information in the database</td>
+    </tr>
+
+    <tr>
+        <td>FR-13</td>
+        <td>Cancel booking</td>
+    </tr>
+
+    <tr>
+        <td>FR-14</td>
+        <td>View rental history</td>
+    </tr>
+
+    <tr>
+        <td>FR-15</td>
+        <td>Manage user profile</td>
+    </tr>
+
+    <tr>
+        <td>FR-16</td>
+        <td>Add camera and other equipment</td>
+    </tr>
+
+     <tr>
+        <td>FR-17</td>
+        <td>Update equipment information</td>
+    </tr>
+
+    <tr>
+        <td>FR-18</td>
+        <td>Delete equipment information</td>
+    </tr>
+
+    <tr>
+        <td>FR-19</td>
+        <td>Generate reports</td>
+    </tr>
+
+    <tr>
+        <td>FR-20</td>
+        <td>User profile edit</td>
+    </tr>
+
+    <tr>
+        <td>FR-21</td>
+        <td>Delete user profile</td>
+    </tr>
+
+    <tr>
+        <td>FR-22</td>
+        <td>User logout</td>
+    </tr>
+
+</table>
+<br><br>
+
+<div class="block">
+    <h2>Non-Functional Requirements</h2>
+        <table class="ba-table">
+            <tr>
+                <th>ID</th>
+                <th>Requirement category</th>
+                <th>Requirement</th>
+            </tr>
+
+            <tr>
+                <td>NFR-01</td>
+                <td>Usability</td>
+                <td>User shall be able to complete the registration within 3 steps</td>
+            </tr>
+
+            <tr>
+                <td>NFR-02</td>
+                <td>Performance</td>
+                <td>Pages shall load within 5 seconds</td>
+            </tr>
+
+            <tr>
+                <td>NFR-03</td>
+                <td>Security</td>
+                <td>Password shall be encrypted before storage</td>
+            </tr>
+
+            <tr>
+                <td>NFR-04</td>
+                <td>Usability</td>
+                <td>User shall be able to complete the booking in 5 steps</td>
+            </tr>
+
+            <tr>
+                <td>NFR-05</td>
+                <td>Security</td>
+                <td>Only authenticated users can access bookings</td>
+            </tr>
+
+            <tr>
+                <td>NFR-06</td>
+                <td>Availability</td>
+                <td>System shall be available 24/7</td>
+            </tr>
+
+            <tr>
+                <td>NFR-07</td>
+                <td>Performance</td>
+                <td>Booking requests shall process within 5 seconds</td>
+            </tr>
+
+             <tr>
+                <td>NFR-08</td>
+                <td>Performance</td>
+                <td>The system shall display booking confirmation within 5 seconds of successful booking submission</td>
+            </tr>
+
+            <tr>
+                <td>NFR-09</td>
+                <td>Reliability</td>
+                <td>The system shall perform automated database backups every 72 hours</td>
+            </tr>
+
+            <tr>
+                <td>NFR-10</td>
+                <td>Performance</td>
+                <td>Stored data shall be retrieved within 5 seconds</td>
+            </tr>
+
+             <tr>
+                <td>NFR-11</td>
+                <td>Performance</td>
+                <td>Report shall be generated within 10 seconds</td>
+            </tr>
+
+
+        </table>
+    </div>
+
+    <!-- 5. USE CASE SCENARIOS -->
+    <div class="block">
+        <h1>User Stories</h1>
+
+        
+        <ul>
+            <li>As a customer, I want to create a user account as I can access to system and it’s services </li>
+            <li>As a customer, I want to log in to the system as I can access booking and account management features</li>
+            <li>As a customer, I want to search for cameras by category so that I can quickly find equipment that matches my needs.</li>
+            <li>As a customer, I want to book equipment through the system so that reserve equipment quickly and conveniently</li>
+            <li>As a customer, I want to cancel bookings so that I can modify or correct my reservation when necessary.</li>
+            <li>As a customer, I want to view my rental history so that I can track my previous rentals and bookings</li>
+            <li>As a customer, I want to edit profile so that my account details remain accurate and up to date</li>
+            <li>As a customer, I want to view camera details so that I can compare available equipment before making a booking</li>
+            <li>As a customer, I want to check equipment availability so that I can book only available items</li>
+            <li>As a customer, I want to log out of the system so that my account remains secure when using shared devices</li>
+            <li>As an administrator, I want to add new equipment so that customers can view newly available rental items</li>
+            <li>As an administrator, I want to update equipment details so that details remain accurate and up to date</li>
+            <li>As an administrator, I want to manage bookings so that rental operations remain organized</li>
+            <li>As an administrator, I want to view rent history so that I can monitor customer rentals and manage rental records effectively</li>
+            <li>As an administrator, I want to remove equipment from the inventory so that customers can view up to date and available equipment details only</li>
+        </ul>
+    </div>
+
+     <!-- 6. BUSINESS RULES -->
+    <div class="block">
+        <h1>Business Rules</h1>
+
+    <table class="ba-table">
+
+        <tr>
+            <th>ID</th>
+            <th>Business Rule</th>
+        </tr>
+
+        <tr>
+            <td>BR-01</td>
+            <td>Users must register and authenticate before accessing protected system features</td>
+        </tr>
+
+        <tr>
+            <td>BR-02</td>
+            <td>Each user must register with a unique email address and username</td>
+        </tr>
+
+        <tr>
+            <td>BR-03</td>
+            <td>The password must contain at least 8 characters including letters, numbers and symbols</td>
+        </tr>
+
+        <tr>
+            <td>BR-04</td>
+            <td>Users may only book equipment that is available for the selected rental period</td>
+        </tr>
+
+        <tr>
+            <td>BR-05</td>
+            <td>Only administrators can add, update or delete equipment</td>
+        </tr>
+
+        <tr>
+            <td>BR-06</td>
+            <td>Only administrators may generate monthly rental reports</td>
+        </tr>
+
+        <tr>
+            <td>BR-07</td>
+            <td>The rental end date must be later than the rental start date</td>
+        </tr>
+
+        <tr>
+            <td>BR-08</td>
+            <td>A customer may not have overlapping bookings for the same rental period</td>
+        </tr>
+
+        <tr>
+            <td>BR-09</td>
+            <td>Cancelled bookings shall release the equipment for future reservations</td>
+        </tr>
+
+        <tr>
+            <td>BR-10</td>
+            <td>Users may edit only their own profile information</td>
+        </tr>
+
+        <tr>
+            <td>BR-11</td>
+            <td>Deleted user accounts shall no longer be able to access the system</td>
+        </tr>
+
+</table>
+</div>
+
+    <!-- 7. USE CASE DIAGRAM -->
+    <div class="block">
+        <h1>Use Case Diagram</h1>
+
+        <img src="../images/UseCaseDiagram.png" alt="Use Case Diagram"
+             style="width:100%; border-radius:10px; margin-top:10px;">
+
+        <p style="color:#B8C5D6; font-size:14px;">
+            Figure: Camera Rental System Use Case Diagram
+        </p>
+    </div>
+
+    <!-- 6. USE CASE SPECIFICATIONS -->
+     <div class="block">
+        <h1>Use Case Specifications</h1>
+     </div>
+    <div class="block">
+        <table class="ba-table">
+            <tr>
+                <td>Use Case ID</td>
+                <td>UC-01</td>
+            </tr>
+
+            <tr>
+                <td>Use Case Name</td>
+                <td>Create Account</td>
+            </tr>
+
+            <tr>
+                <td>Primary Actor</td>
+                <td>Customer</td>
+            </tr>
+
+            <tr>
+                <td>Goal</td>
+                <td>Allow new user to create an account</td>
+            </tr>
+
+            <tr>
+                <td>Preconditions</td>
+                <td><ul><li>User is not already registered </li><li>User has internet access</li></ul></td>
+            </tr>
+
+            <tr>
+                <td>Trigger</td>
+                <td>User selects the create account option</td>
+            </tr>
+
+            <tr>
+                <td>Main Success Scenario</td>
+                <td>
+                    <table class="ba-table">
+                        <tr>
+                            <th>Step</th>
+                            <th>Action</th>
+                        </tr>
+
+                        <tr>
+                            <td>1</td>
+                            <td>User selects the create account option</td>
+                        </tr>
+
+                        <tr>
+                            <td>2</td>
+                            <td> System displays the user registration form</td>
+                        </tr>
+
+                        <tr>
+                            <td>3</td>
+                            <td> User enters username</td>
+                        </tr>
+
+                        <tr>
+                            <td>4</td>
+                            <td> User enters email address</td>
+                        </tr>
+
+                        <tr>
+                            <td>5</td>
+                            <td> User enters password</td>
+                        </tr>
+
+                        <tr>
+                            <td>6</td>
+                            <td> User enters confirm password</td>
+                        </tr>
+
+                        <tr>
+                            <td>7</td>
+                            <td>System validates the inputs</td>
+                        </tr>
+
+                        <tr>
+                            <td>8</td>
+                            <td>ystem checks whether the username is unique</td>
+                        </tr>
+
+                        <tr>
+                            <td>9</td>
+                            <td>System checks whether the email address is unique</td>
+                        </tr>
+
+                        <tr>
+                            <td>10</td>
+                            <td>System stores the user details</td>
+                        </tr>
+
+                        <tr>
+                            <td>11</td>
+                            <td>ystem displays account successfully created message</td>
+                        </tr>
+                    </table>
+
+                <tr>
+                    <td>Alternative flow</td>
+                    <td>8a. User name already exist<br>
+                        <table class="ba-table">
+                            <tr>
+                                <th>Step</th>
+                                <th>Action</th>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>System displays username already taken</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>User enters another username</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>Flow resumes at step3</td>
+                            </tr>
+                        </table>
+                        <p> 9a. Email address already exists </p>
+                        <table class="ba-table">
+                            <tr>
+                                <th>Step</th>
+                                <th>Action</th>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>System displays email address already taken</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>User enters another email address</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>Flow resumes at step4</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Exceptional flow</td>
+                    <td>6a. Empty fileds<br>
+                        <table class="ba-table">
+                            <tr>
+                                <th>Step</th>
+                                <th>Action</th>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>System displays validatiom error</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>Registration is cancelled until corrected</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Post conditions</td>
+                    <td><ul><li>A new account is created.</li><li>User information is stored.</li></ul></td>
+                </tr>
+                <tr>
+                    <td>Related Functional Requirement</td>
+                    <td>FR-03</td>
+                </tr>    
+                </td>
+            </tr>
+        </table>
+    </div>
+
+   
+    </div>
+
+    <!--Use Case Specification 2-->
+
+<div class="block">
+        <table class="ba-table">
+            <tr>
+                <td>Use Case ID</td>
+                <td>UC-02</td>
+            </tr>
+
+            <tr>
+                <td>Use Case Name</td>
+                <td>User Log in</td>
+            </tr>
+
+            <tr>
+                <td>Primary Actor</td>
+                <td>Customer</td>
+            </tr>
+
+            <tr>
+                <td>Goal</td>
+                <td>Allow a user to access system features</td>
+            </tr>
+
+            <tr>
+                <td>Preconditions</td>
+                <td><ul><li>User has a registered and active account</li>
+                    <li>User has internet access</li>
+                    <li>The login page is available</li>
+                </ul></td>
+            </tr>
+
+            <tr>
+                <td>Trigger</td>
+                <td>User selects the log in option</td>
+            </tr>
+
+            <tr>
+                <td>Main Success Scenario</td>
+                <td>
+                    <table class="ba-table">
+                        <tr>
+                            <th>Step</th>
+                            <th>Action</th>
+                        </tr>
+
+                        <tr>
+                            <td>1</td>
+                            <td>User selects log in option</td>
+                        </tr>
+
+                        <tr>
+                            <td>2</td>
+                            <td> System displays the log in page</td>
+                        </tr>
+
+                        <tr>
+                            <td>3</td>
+                            <td> User enters username or email</td>
+                        </tr>
+
+                        <tr>
+                            <td>4</td>
+                            <td> User enters password</td>
+                        </tr>
+
+                        <tr>
+                            <td>5</td>
+                            <td> User submits the log in form</td>
+                        </tr>
+
+                        <tr>
+                            <td>6</td>
+                            <td>System validates the inputs</td>
+                        </tr>
+
+                        <tr>
+                            <td>7</td>
+                            <td>System authenticate the user</td>
+                        </tr>
+
+                        <tr>
+                            <td>8</td>
+                            <td>System redirects the user to the dashboard/home page</td>
+                        </tr>
+                    </table>
+
+                <tr>
+                    <td>Alternative flow</td>
+                    <td>3a. User name already exist<br>
+                        <table class="ba-table">
+                            <tr>
+                                <th>Step</th>
+                                <th>Action</th>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>System displays an error message</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>User enters a valid username/email</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>Flow resumes at step4</td>
+                            </tr>
+                        </table>
+                        <p> 3a. Incorrect password</p>
+                        <table class="ba-table">
+                            <tr>
+                                <th>Step</th>
+                                <th>Action</th>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>System displays incorrect password</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>User enters another password</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>Flow resumes at step4</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Exceptional flow</td>
+                    <td>4a. Empty required fileds<br>
+                        <table class="ba-table">
+                            <tr>
+                                <th>Step</th>
+                                <th>Action</th>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>System displays validatiom error</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>User corrects the missing fields</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>Flow resumes at Step 3</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Post conditions</td>
+                    <td>User is successfully authenticated and granted access to the system</td>
+                </tr>
+                <tr>
+                    <td>Related Functional Requirement</td>
+                    <td>FR-04</td>
+                </tr>    
+                </td>
+            </tr>
+        </table>
+    </div>
+
+   
+    </div>
+
+        <!--Use Case Specification 3-->
+
+<div class="block">
+        <table class="ba-table">
+            <tr>
+                <td>Use Case ID</td>
+                <td>UC-03</td>
+            </tr>
+
+            <tr>
+                <td>Use Case Name</td>
+                <td>Search equipment</td>
+            </tr>
+
+            <tr>
+                <td>Primary Actor</td>
+                <td>Customer</td>
+            </tr>
+
+            <tr>
+                <td>Goal</td>
+                <td>Allow a customer to search for equipment based on keyword</td>
+            </tr>
+
+            <tr>
+                <td>Preconditions</td>
+                <td><ul><li>User has an active account</li>
+                    <li>User is logged in</li>
+                    <li>User has internet access</li>
+                </ul></td>
+            </tr>
+
+            <tr>
+                <td>Trigger</td>
+                <td>User selects search option</td>
+            </tr>
+
+            <tr>
+                <td>Main Success Scenario</td>
+                <td>
+                    <table class="ba-table">
+                        <tr>
+                            <th>Step</th>
+                            <th>Action</th>
+                        </tr>
+
+                        <tr>
+                            <td>1</td>
+                            <td>User selects search option</td>
+                        </tr>
+
+                        <tr>
+                            <td>2</td>
+                            <td>System displays the search screen</td>
+                        </tr>
+
+                        <tr>
+                            <td>3</td>
+                            <td> User enters keyword</td>
+                        </tr>
+
+                        <tr>
+                            <td>4</td>
+                            <td>System searches the equipment database using the entered keyword</td>
+                        </tr>
+
+                        <tr>
+                            <td>5</td>
+                            <td>System displays the matching equipment list</td>
+                        </tr>
+                    </table>
+
+                <tr>
+                    <td>Alternative flow</td>
+                    <td>4a.No matching result found<br>
+                        <table class="ba-table">
+                            <tr>
+                                <th>Step</th>
+                                <th>Action</th>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>System displays no matching equipment found</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>User enters another keyword</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>Flow resumes at step4</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Exceptional flow</td>
+                    <td>4a. Empty search fileds<br>
+                        <table class="ba-table">
+                            <tr>
+                                <th>Step</th>
+                                <th>Action</th>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>System displays validation message prompting the user to enter a keyword</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>User enters a keyword</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>Flow resumes at Step4</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Post conditions</td>
+                    <td>User successfully views the search results</td>
+                </tr>
+                <tr>
+                    <td>Related Functional Requirement</td>
+                    <td>FR-04</td>
+                </tr>    
+                </td>
+            </tr>
+        </table>
+    </div>
+
+   
+    </div>
+
+    <!-- 7. ACTIVITY DIAGRAM -->
+    <div class="block">
+        <h2>Activity Diagrams</h2>
+
+        <img src="../images/AD_createAccount.png" alt="Use Case Diagram"
+             style="width:100%; border-radius:10px; margin-top:10px;">
+
+        <p style="color:#B8C5D6; font-size:14px;">
+            Figure: Create User Account Activity Diagram
+        </p>
+    </div>
+
+    <div class="block">
+        <h2>Activity Diagrams</h2>
+
+        <img src="../images/AD_BookEquipment.png" alt="Use Case Diagram"
+             style="width:100%; border-radius:10px; margin-top:10px;">
+
+        <p style="color:#B8C5D6; font-size:14px;">
+            Figure: Book Equipment Activity Diagram
+        </p>
+    </div>
+
+     <!-- 9. ER DIAGRAM -->
+    <div class="block">
+        <h2>Entity Relationship Diagram</h2>
+
+        <p>
+            Designed a conceptual ER diagram for a Camera Rental Management System using Chen 
+            notation. The model defines key entities such as Customer, Booking, Equipment,
+            Category, Account, and Administrator, along with their relationships and
+            cardinalities. The design serves as the foundation for the relational database 
+            implementation.
+        </p>
+
+        <img src="../images/ER_CameraRental.png" alt="Use Case Diagram"
+             style="width:100%; border-radius:10px; margin-top:10px;">
+
+        <p style="color:#B8C5D6; font-size:14px;">
+            Figure: Entity Relationship Diagram
+        </p>
+    </div>
+
+    <!-- =========================
+     UI/UX PROTOTYPE SECTION
+========================= -->
+<section class="case-study-section uiux-section" id="uiux-prototype">
+
+    <div class="section-heading">
+        <div>
+            <!--<p class="section-label">SOLUTION DESIGN</p>-->
+            <h2>UI/UX <span>Prototype</span></h2>
+        </div>
+    </div>
+
+    <div class="section-intro glass-card">
+        <div class="intro-icon">
+            <i class="fas fa-palette"></i>
+        </div>
+
+        <div class="intro-content">
+            <h3>From Requirements to User Interface</h3>
+
+            <p>
+                Based on the identified requirements, user stories, use cases,
+                and activity flows, I developed high-fidelity UI prototypes
+                for the Camera Rental Management System.
+            </p>
+
+            <p>
+                The prototypes translate the functional requirements into
+                intuitive user interfaces while maintaining consistency,
+                usability, and a professional visual identity throughout
+                the system.
+            </p>
+        </div>
+    </div>
+
+
+    <!-- =========================
+         BA TRACEABILITY FLOW
+    ========================= -->
+    <div class="traceability-container">
+
+        <div class="traceability-title">
+            <span>BA → UI CONNECTION</span>
+            <h3>From Analysis to Prototype</h3>
+        </div>
+
+        <div class="traceability-flow">
+
+            <div class="trace-item">
+                <div class="trace-icon">
+                    <i class="fas fa-clipboard-list"></i>
+                </div>
+                <h4>Requirements</h4>
+                <p>Business & Functional Requirements</p>
+            </div>
+
+            <div class="trace-arrow">
+                <i class="fas fa-arrow-right"></i>
+            </div>
+
+            <div class="trace-item">
+                <div class="trace-icon">
+                    <i class="fas fa-user-check"></i>
+                </div>
+                <h4>User Stories</h4>
+                <p>User needs and expectations</p>
+            </div>
+
+            <div class="trace-arrow">
+                <i class="fas fa-arrow-right"></i>
+            </div>
+
+            <div class="trace-item">
+                <div class="trace-icon">
+                    <i class="fas fa-project-diagram"></i>
+                </div>
+                <h4>Use Cases</h4>
+                <p>System interactions and workflows</p>
+            </div>
+
+            <div class="trace-arrow">
+                <i class="fas fa-arrow-right"></i>
+            </div>
+
+            <div class="trace-item">
+                <div class="trace-icon">
+                    <i class="fas fa-desktop"></i>
+                </div>
+                <h4>UI Prototype</h4>
+                <p>High-fidelity interface design</p>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- =========================
+         AUTHENTICATION MODULE
+    ========================= -->
+    <div class="subsection-heading">
+        <span class="subsection-line"></span>
+        <div>
+            <p>USER AUTHENTICATION</p>
+            <h3>Authentication Module</h3>
+        </div>
+    </div>
+
+    <div class="module-description glass-card">
+
+        <div class="module-icon">
+            <i class="fas fa-lock"></i>
+        </div>
+
+        <div>
+            <h4>Customer Authentication</h4>
+
+            <p>
+                The authentication module allows customers to create an
+                account and securely access the Camera Rental Management
+                System. The interface was designed based on the
+                authentication-related requirements and use cases.
+            </p>
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         PROTOTYPE CARDS
+    ========================= -->
+    <div class="prototype-grid">
+
+        <!-- Registration -->
+        <article class="prototype-card glass-card">
+
+            <div class="prototype-image-wrapper">
+
+                <!-- Replace this path with your actual image -->
+                <img 
+                    src="../images/camera-rental-registration.png"
+                    alt="Camera Rental Management System registration page prototype"
+                    class="prototype-image"
+                >
+
+                <div class="prototype-overlay">
+                    <span>
+                        <i class="fas fa-expand"></i>
+                        Registration Prototype
+                    </span>
+                </div>
+
+            </div>
+
+            <div class="prototype-content">
+
+                <div class="prototype-number">01</div>
+
+                <div>
+                    <h3>Registration Page</h3>
+
+                    <p>
+                        Allows new customers to create an account before
+                        accessing the camera rental services.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="prototype-features">
+
+                <span>
+                    <i class="fas fa-user"></i>
+                    Full Name
+                </span>
+
+                <span>
+                    <i class="fas fa-envelope"></i>
+                    Email
+                </span>
+
+                <span>
+                    <i class="fas fa-phone"></i>
+                    Phone
+                </span>
+
+                <span>
+                    <i class="fas fa-lock"></i>
+                    Password
+                </span>
+
+            </div>
+
+        </article>
+
+
+        <!-- Login -->
+        <article class="prototype-card glass-card">
+
+            <div class="prototype-image-wrapper">
+
+                <!-- Replace this path with your actual image -->
+                <img 
+                    src="../images/camera-rental-login.png"
+                    alt="Camera Rental Management System login page prototype"
+                    class="prototype-image"
+                >
+
+                <div class="prototype-overlay">
+                    <span>
+                        <i class="fas fa-expand"></i>
+                        Login Prototype
+                    </span>
+                </div>
+
+            </div>
+
+            <div class="prototype-content">
+
+                <div class="prototype-number">02</div>
+
+                <div>
+                    <h3>Login Page</h3>
+
+                    <p>
+                        Allows registered customers to authenticate and
+                        access their account and rental services.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="prototype-features">
+
+                <span>
+                    <i class="fas fa-envelope"></i>
+                    Email
+                </span>
+
+                <span>
+                    <i class="fas fa-lock"></i>
+                    Password
+                </span>
+
+                <span>
+                    <i class="fas fa-check-square"></i>
+                    Remember Me
+                </span>
+
+                <span>
+                    <i class="fas fa-key"></i>
+                    Forgot Password
+                </span>
+
+            </div>
+
+        </article>
+
+    </div>
+
+
+    <!-- =========================
+         DESIGN DECISIONS
+    ========================= -->
+    <div class="design-decisions glass-card">
+
+        <div class="decision-heading">
+            <div class="decision-icon">
+                <i class="fas fa-lightbulb"></i>
+            </div>
+
+            <div>
+                <p>DESIGN THINKING</p>
+                <h3>Key Design Decisions</h3>
+            </div>
+        </div>
+
+        <div class="decision-grid">
+
+            <div class="decision-item">
+                <i class="fas fa-layer-group"></i>
+                <div>
+                    <h4>Consistency</h4>
+                    <p>
+                        Consistent typography, spacing, colors, and
+                        components are used across the authentication
+                        interfaces.
+                    </p>
+                </div>
+            </div>
+
+            <div class="decision-item">
+                <i class="fas fa-user-friends"></i>
+                <div>
+                    <h4>User-Centered Design</h4>
+                    <p>
+                        The interface focuses on making common customer
+                        actions simple and easy to understand.
+                    </p>
+                </div>
+            </div>
+
+            <div class="decision-item">
+                <i class="fas fa-mobile-alt"></i>
+                <div>
+                    <h4>Responsive Design</h4>
+                    <p>
+                        The interface is designed to provide a consistent
+                        experience across desktop and mobile devices.
+                    </p>
+                </div>
+            </div>
+
+            <div class="decision-item">
+                <i class="fas fa-exclamation-circle"></i>
+                <div>
+                    <h4>Validation & Feedback</h4>
+                    <p>
+                        Clear validation and error states help users
+                        identify and correct incorrect information.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         TOOL USED
+    ========================= -->
+    <div class="prototype-tool">
+
+        <span class="tool-label">PROTOTYPING TOOL</span>
+
+        <div class="tool-badge">
+            <i class="fas fa-wand-magic-sparkles"></i>
+            <span>Stitch AI</span>
+        </div>
+
+        <p>
+            Used to explore and prototype the authentication interface
+            and establish the visual direction of the application.
+        </p>
+
+    </div>
+
+</section>
+
+</section>
+
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <h3>Parami Ashinsa</h3>
+
+        <p>
+            ICT Undergraduate | Aspiring Business & Data Analyst
+        </p>
+
+        <div class="footer-socials">
+
+            <a href="https://www.linkedin.com/in/paramiashinsa" target="_blank">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/Parami2002067"><i class="fab fa-github"></i></a>
+            <a href="mailto:ashinsaparami2002@gmail.com">
+                <i class="fas fa-envelope"></i>
+            </a>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 All Rights Reserved
+        </p>
+
+    </div>
+
+</footer>
+
+</body>
+</html>

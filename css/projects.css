@@ -1,0 +1,495 @@
+/* ==========================================================
+   SHARED PROJECT PAGES
+   Visual language aligned with the main portfolio:
+   midnight navy, blue accents, Poppins typography and
+   restrained glassmorphism.
+
+   Load AFTER styles.css on every project detail page.
+   Project-specific CSS should only contain truly unique
+   components or layout adjustments.
+========================================================== */
+
+:root {
+    --project-bg: #050816;
+    --project-panel: rgba(16, 22, 47, 0.72);
+    --project-panel-strong: rgba(16, 22, 47, 0.92);
+    --project-border: #1e293b;
+    --project-blue: #3b82f6;
+    --project-blue-light: #60a5fa;
+    --project-text: #ffffff;
+    --project-muted: #b8c5d6;
+    --project-radius: 16px;
+    --project-shadow: 0 18px 45px rgba(0, 0, 0, 0.20);
+}
+
+/* Page foundation */
+.project-page {
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: var(--project-bg);
+    color: var(--project-text);
+    font-family: 'Poppins', sans-serif;
+}
+
+.project-page *,
+.project-page *::before,
+.project-page *::after {
+    box-sizing: border-box;
+}
+
+.project-page a {
+    color: inherit;
+}
+
+/* Shared navigation treatment */
+.project-page .navbar {
+    border-bottom: 1px solid rgba(96, 165, 250, 0.12);
+    background: rgba(5, 8, 22, 0.88);
+    backdrop-filter: blur(14px);
+}
+
+.project-page .logo span {
+    color: var(--project-blue);
+}
+
+.project-page .nav-links a {
+    transition: color 0.25s ease;
+}
+
+.project-page .nav-links a:hover,
+.project-page .nav-links a.active {
+    color: var(--project-blue-light);
+}
+
+/* Optional compact back link */
+.project-page .back-btn {
+    color: var(--project-muted);
+    transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.project-page .back-btn:hover {
+    color: var(--project-blue-light);
+    transform: translateX(-3px);
+}
+
+/* Project hero — use with .project-hero */
+.project-hero {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    min-height: clamp(430px, 68vh, 650px);
+    width: 100%;
+    padding: 130px 8% 80px;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 78% 42%,
+            rgba(59, 130, 246, 0.17), transparent 32%),
+        linear-gradient(135deg, #080d20 0%, #050816 62%, #0b1530 100%);
+}
+
+.project-hero::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(
+        90deg,
+        rgba(5, 8, 22, 0.35),
+        transparent 75%
+    );
+}
+
+.project-hero__content,
+.project-title {
+    position: relative;
+    z-index: 1;
+    width: min(100%, 680px);
+}
+
+.project-hero__eyebrow,
+.project-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 18px;
+    color: var(--project-blue-light);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.project-hero__eyebrow::before,
+.project-label::before {
+    content: "";
+    width: 28px;
+    height: 1px;
+    background: var(--project-blue);
+}
+
+.project-hero h1,
+.project-title h1 {
+    margin: 0 0 18px;
+    color: var(--project-text);
+    font-size: clamp(2.45rem, 5vw, 4.5rem);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.04em;
+}
+
+.project-hero__subtitle,
+.project-title p {
+    max-width: 600px;
+    margin: 0;
+    color: var(--project-muted);
+    font-size: 1rem;
+    line-height: 1.85;
+}
+
+.project-hero__tags,
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 26px;
+}
+
+.project-hero__tags span,
+.project-tags span {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 13px;
+    border: 1px solid rgba(59, 130, 246, 0.28);
+    border-radius: 999px;
+    background: rgba(16, 22, 47, 0.72);
+    color: #cfe2ff;
+    font-size: 0.76rem;
+    font-weight: 500;
+}
+
+/* Full-width image hero option.
+   Set --project-hero-image: url('../images/...') on the hero. */
+.project-hero--image {
+    background-image:
+        linear-gradient(90deg,
+            rgba(5, 8, 22, 0.97) 0%,
+            rgba(5, 8, 22, 0.84) 34%,
+            rgba(5, 8, 22, 0.38) 65%,
+            rgba(5, 8, 22, 0.08) 100%),
+        var(--project-hero-image);
+    background-size: cover;
+    background-position: center right;
+    background-repeat: no-repeat;
+}
+
+/* Main content wrapper */
+.project-details {
+    width: min(100% - 48px, 1080px);
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 64px 0 100px;
+}
+
+/* Content panels */
+.project-details > .block,
+.project-content-card {
+    margin: 0 0 24px;
+    padding: clamp(22px, 3vw, 32px);
+    border: 1px solid var(--project-border);
+    border-radius: var(--project-radius);
+    background: var(--project-panel);
+    box-shadow: 0 12px 34px rgba(0, 0, 0, 0.13);
+    transition: border-color 0.25s ease, transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.project-details > .block:hover,
+.project-content-card:hover {
+    border-color: rgba(59, 130, 246, 0.42);
+    box-shadow: var(--project-shadow);
+}
+
+.project-details .block h1,
+.project-details .block h2,
+.project-content-card h2 {
+    color: var(--project-text);
+    line-height: 1.35;
+}
+
+.project-details .block h1 {
+    margin: 0 0 16px;
+    font-size: clamp(1.5rem, 2.6vw, 2rem);
+    letter-spacing: -0.025em;
+}
+
+.project-details .block h2,
+.project-content-card h2 {
+    margin: 0 0 13px;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.project-details .block h3,
+.project-content-card h3 {
+    color: var(--project-text);
+    font-size: 1.04rem;
+    margin: 0 0 10px;
+}
+
+.project-details .block p,
+.project-details .block li,
+.project-content-card p,
+.project-content-card li {
+    color: var(--project-muted);
+    font-size: 0.93rem;
+    line-height: 1.85;
+}
+
+.project-details .block p + p {
+    margin-top: 12px;
+}
+
+.project-details .block ul,
+.project-content-card ul {
+    padding-left: 1.25rem;
+}
+
+.project-details .block li,
+.project-content-card li {
+    padding: 3px 0 3px 2px;
+}
+
+.project-details .block li::marker,
+.project-content-card li::marker {
+    color: var(--project-blue-light);
+}
+
+/* Section heading divider option */
+.project-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 58px 0 22px;
+}
+
+.project-section-heading::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        rgba(59, 130, 246, 0.5),
+        transparent
+    );
+}
+
+.project-section-heading h2 {
+    margin: 0;
+    color: var(--project-text);
+    font-size: clamp(1.45rem, 2.5vw, 1.9rem);
+}
+
+/* Tables */
+.project-page .ba-table,
+.project-page .project-table {
+    width: 100%;
+    margin: 16px 0 4px;
+    border: 1px solid var(--project-border);
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    background: rgba(5, 8, 22, 0.42);
+}
+
+.project-page .ba-table th,
+.project-page .ba-table td,
+.project-page .project-table th,
+.project-page .project-table td {
+    padding: 13px 15px;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+    text-align: left;
+    vertical-align: top;
+    color: var(--project-muted);
+    font-size: 0.87rem;
+    line-height: 1.65;
+}
+
+.project-page .ba-table th,
+.project-page .project-table th {
+    background: rgba(59, 130, 246, 0.13);
+    color: var(--project-blue-light);
+    font-weight: 600;
+}
+
+.project-page .ba-table tr:last-child > td,
+.project-page .project-table tr:last-child > td {
+    border-bottom: 0;
+}
+
+.project-page .ba-table tr:hover > td,
+.project-page .project-table tr:hover > td {
+    background: rgba(59, 130, 246, 0.055);
+}
+
+.project-page .ba-table .ba-table {
+    margin: 10px 0;
+}
+
+/* Images, diagrams and screenshots */
+.project-page .project-details img,
+.project-page .project-content-card img {
+    max-width: 100%;
+    height: auto;
+}
+
+.project-page .project-details .block > img,
+.project-page .diagram-image {
+    display: block;
+    width: 100%;
+    margin: 18px auto 10px;
+    padding: 8px;
+    border: 1px solid var(--project-border);
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
+}
+
+.project-image-caption {
+    margin-top: 8px;
+    color: #8fa2bd;
+    text-align: center;
+    font-size: 0.8rem;
+}
+
+/* Glass panels and reusable cards */
+.project-page .glass-card,
+.project-glass-card {
+    border: 1px solid var(--project-border);
+    border-radius: var(--project-radius);
+    background: rgba(16, 22, 47, 0.68);
+    backdrop-filter: blur(12px);
+}
+
+.project-card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.project-info-card {
+    padding: 22px;
+    border: 1px solid var(--project-border);
+    border-radius: 14px;
+    background: var(--project-panel);
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.project-info-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(59, 130, 246, 0.5);
+}
+
+.project-info-card i,
+.project-info-card .card-icon {
+    color: var(--project-blue-light);
+    font-size: 1.35rem;
+    margin-bottom: 14px;
+}
+
+.project-info-card h3 {
+    color: var(--project-text);
+    margin-bottom: 8px;
+    font-size: 1rem;
+}
+
+.project-info-card p {
+    color: var(--project-muted);
+    font-size: 0.87rem;
+    line-height: 1.75;
+}
+
+/* Footer */
+.project-page .footer {
+    border-top: 1px solid rgba(59, 130, 246, 0.15);
+}
+
+/* Responsive tables: wrap each table in .table-wrap for scrolling,
+   or allow the table itself to scroll on smaller screens. */
+@media (max-width: 768px) {
+    .project-hero {
+        min-height: 520px;
+        padding: 120px 7% 65px;
+    }
+
+    .project-hero--image {
+        background-image:
+            linear-gradient(0deg,
+                rgba(5, 8, 22, 0.97) 0%,
+                rgba(5, 8, 22, 0.78) 48%,
+                rgba(5, 8, 22, 0.2) 100%),
+            var(--project-hero-image);
+        background-position: 62% center;
+    }
+
+    .project-hero h1,
+    .project-title h1 {
+        font-size: clamp(2.25rem, 9vw, 3.5rem);
+    }
+
+    .project-details {
+        width: calc(100% - 30px);
+        padding: 42px 0 70px;
+    }
+
+    .project-details > .block,
+    .project-content-card {
+        padding: 21px 18px;
+        border-radius: 14px;
+    }
+
+    .project-page .ba-table,
+    .project-page .project-table {
+        display: block;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .project-page .ba-table th,
+    .project-page .ba-table td,
+    .project-page .project-table th,
+    .project-page .project-table td {
+        min-width: 110px;
+        padding: 11px 12px;
+        font-size: 0.82rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .project-hero {
+        min-height: 480px;
+    }
+
+    .project-hero__tags span,
+    .project-tags span {
+        font-size: 0.69rem;
+        padding: 7px 10px;
+    }
+
+    .project-details .block h1 {
+        font-size: 1.42rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .project-page *,
+    .project-page *::before,
+    .project-page *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

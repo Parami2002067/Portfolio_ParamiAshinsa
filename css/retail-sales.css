@@ -1,0 +1,409 @@
+/*
+  Retail Sales Analytics — unique page styles
+  Load after styles.css and projects.css.
+  Shared typography, navigation, hero layout, tables and general cards
+  remain owned by projects.css.
+*/
+
+.retail-sales-page {
+    --retail-blue: #3b82f6;
+    --retail-cyan: #38bdf8;
+}
+
+/* Hero image: save the generated image as:
+   ../images/project-heroes/retail-sales-hero.png */
+.retail-sales-page .retail-sales-hero {
+    background-image:
+        linear-gradient(90deg,
+            rgba(5, 8, 22, 0.97) 0%,
+            rgba(5, 8, 22, 0.86) 43%,
+            rgba(5, 8, 22, 0.36) 100%),
+        url("../images/Thumbnails/retailSalesHero.png");
+    background-size: cover;
+    background-position: center;
+}
+
+/* ETL stages */
+.retail-sales-page .etl-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.15rem;
+    margin: 2rem 0;
+}
+
+.retail-sales-page .etl-card,
+.retail-sales-page .etl-card2 {
+    min-width: 0;
+    padding: 1.4rem;
+    border: 1px solid rgba(96, 165, 250, 0.2);
+    border-radius: 18px;
+    background: linear-gradient(145deg, rgba(17, 35, 70, .86), rgba(8, 17, 38, .88));
+    box-shadow: 0 14px 35px rgba(0, 0, 0, .18);
+}
+
+.retail-sales-page .etl-card h3,
+.retail-sales-page .etl-card2 h3 {
+    color: #f4f7ff;
+    margin: .75rem 0;
+}
+
+.retail-sales-page .etl-card p,
+.retail-sales-page .etl-card li,
+.retail-sales-page .etl-card2 p {
+    color: #b8c5d6;
+    line-height: 1.7;
+}
+
+.retail-sales-page .etl-icon {
+    display: grid;
+    place-items: center;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 13px;
+    color: #dbeafe;
+    background: rgba(59, 130, 246, .18);
+    border: 1px solid rgba(96, 165, 250, .28);
+    font-size: 1.35rem;
+}
+
+.retail-sales-page .vertical-etl-flow {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    margin: 2rem auto;
+}
+
+.retail-sales-page .vertical-etl-flow > .etl-card,
+.retail-sales-page .vertical-etl-flow > .etl-card2 {
+    width: min(100%, 620px);
+}
+
+.retail-sales-page .vertical-arrow {
+    color: #60a5fa;
+    font-size: 1.65rem;
+    line-height: 1;
+}
+
+.retail-sales-page .database-group {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: .8rem;
+    width: min(100%, 760px);
+}
+
+.retail-sales-page .mini-card {
+    padding: 1rem .75rem;
+    text-align: center;
+    color: #dbeafe;
+    border-radius: 13px;
+    background: rgba(59, 130, 246, .13);
+    border: 1px solid rgba(96, 165, 250, .24);
+    font-weight: 600;
+}
+
+/* Data quality and challenge cards */
+.retail-sales-page .quality-card,
+.retail-sales-page .challenge-card {
+    padding: 1.4rem;
+    border: 1px solid rgba(96, 165, 250, .18);
+    border-radius: 18px;
+    background: rgba(12, 27, 55, .72);
+}
+
+.retail-sales-page .challenge-container {
+    display: grid;
+    gap: 1.2rem;
+}
+
+.retail-sales-page .challenge-card {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 1.2rem;
+}
+
+.retail-sales-page .challenge-icon {
+    display: grid;
+    place-items: center;
+    width: 3.2rem;
+    height: 3.2rem;
+    border-radius: 14px;
+    color: #bfdbfe;
+    background: rgba(59, 130, 246, .18);
+    font-size: 1.25rem;
+}
+
+.retail-sales-page .challenge-content h3 {
+    color: #f4f7ff;
+    margin-top: 0;
+}
+
+.retail-sales-page .challenge-content h4 {
+    color: #60a5fa;
+    margin: .85rem 0 .35rem;
+}
+
+.retail-sales-page .challenge-content p,
+.retail-sales-page .challenge-content li {
+    color: #b8c5d6;
+    line-height: 1.7;
+}
+
+/* SQL validation and query examples */
+.retail-sales-page .sql-validation-section {
+    margin: 2rem 0;
+}
+
+.retail-sales-page .sql-card {
+    margin: 1.3rem 0;
+    padding: 1.35rem;
+    overflow: hidden;
+    border: 1px solid rgba(96, 165, 250, .18);
+    border-radius: 18px;
+    background: rgba(10, 22, 47, .8);
+}
+
+.retail-sales-page .sql-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.retail-sales-page .sql-card-header h3 {
+    display: inline-block;
+    color: #f4f7ff;
+    margin: 0 0 0 .65rem;
+}
+
+.retail-sales-page .query-number {
+    display: inline-grid;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 9px;
+    color: #dbeafe;
+    background: rgba(59, 130, 246, .22);
+    font-weight: 700;
+}
+
+.retail-sales-page .query-type {
+    color: #93c5fd;
+    font-size: .8rem;
+    padding: .4rem .7rem;
+    border: 1px solid rgba(96, 165, 250, .2);
+    border-radius: 999px;
+}
+
+.retail-sales-page .query-description {
+    color: #b8c5d6;
+    line-height: 1.65;
+}
+
+.retail-sales-page .code-container {
+    margin: 1rem 0;
+    overflow: hidden;
+    border: 1px solid rgba(96, 165, 250, .16);
+    border-radius: 12px;
+    background: #050b19;
+}
+
+.retail-sales-page .code-header {
+    padding: .65rem 1rem;
+    color: #93c5fd;
+    background: rgba(59, 130, 246, .12);
+    font-size: .8rem;
+    font-weight: 700;
+}
+
+.retail-sales-page .code-container pre {
+    margin: 0;
+    padding: 1rem;
+    overflow-x: auto;
+    color: #dbeafe;
+    line-height: 1.65;
+}
+
+.retail-sales-page .output-box {
+    margin-top: 1rem;
+    padding: 1rem;
+    border-radius: 12px;
+    background: rgba(59, 130, 246, .07);
+}
+
+.retail-sales-page .output-box h4 {
+    color: #93c5fd;
+    margin-top: 0;
+}
+
+.retail-sales-page .output-box img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: .6rem auto 0;
+    border-radius: 10px;
+}
+
+/* SQL analytics category cards and modal */
+.retail-sales-page .sql-analytics {
+    margin: 3rem 0;
+}
+
+.retail-sales-page .sql-analytics .section-header {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.retail-sales-page .sql-analytics .section-header p {
+    color: #b8c5d6;
+}
+
+.retail-sales-page .analytics-category {
+    margin: 2rem 0;
+}
+
+.retail-sales-page .analytics-category > h3 {
+    color: #dbeafe;
+    margin-bottom: 1rem;
+}
+
+.retail-sales-page .analytics-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.retail-sales-page .query-card {
+    padding: 1.3rem;
+    border: 1px solid rgba(96, 165, 250, .18);
+    border-radius: 17px;
+    background: linear-gradient(145deg, rgba(17, 35, 70, .8), rgba(8, 17, 38, .88));
+}
+
+.retail-sales-page .query-icon {
+    font-size: 1.5rem;
+    margin-bottom: .7rem;
+}
+
+.retail-sales-page .query-card h4 {
+    color: #f4f7ff;
+}
+
+.retail-sales-page .query-card p {
+    color: #b8c5d6;
+    line-height: 1.6;
+}
+
+.retail-sales-page .query-btn {
+    border: 1px solid rgba(96, 165, 250, .35);
+    border-radius: 999px;
+    padding: .65rem 1rem;
+    color: #dbeafe;
+    background: rgba(59, 130, 246, .17);
+    cursor: pointer;
+    transition: background .2s ease, transform .2s ease;
+}
+
+.retail-sales-page .query-btn:hover {
+    background: rgba(59, 130, 246, .3);
+    transform: translateY(-2px);
+}
+
+.retail-sales-page .modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    inset: 0;
+    padding: 5vh 1rem;
+    overflow-y: auto;
+    background: rgba(2, 6, 18, .82);
+    backdrop-filter: blur(8px);
+}
+
+.retail-sales-page .modal-content {
+    position: relative;
+    width: min(100%, 850px);
+    margin: auto;
+    padding: 2rem;
+    border: 1px solid rgba(96, 165, 250, .25);
+    border-radius: 20px;
+    background: #0b1731;
+    color: #dbeafe;
+}
+
+.retail-sales-page .close-modal {
+    position: absolute;
+    top: .8rem;
+    right: 1.1rem;
+    color: #bfdbfe;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+/* Dashboard screenshots */
+.retail-sales-page .dashboard-showcase img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: .8rem;
+    border: 1px solid rgba(96, 165, 250, .2);
+    border-radius: 14px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, .22);
+}
+
+.retail-sales-page .dashboard-showcase p {
+    color: #9fb2cc;
+    font-size: .9rem;
+}
+
+/* Technology tags */
+.retail-sales-page .tech-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .65rem;
+}
+
+.retail-sales-page .tech-list span {
+    padding: .55rem .9rem;
+    color: #dbeafe;
+    background: rgba(59, 130, 246, .13);
+    border: 1px solid rgba(96, 165, 250, .2);
+    border-radius: 999px;
+    font-size: .88rem;
+}
+
+@media (max-width: 900px) {
+    .retail-sales-page .etl-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .retail-sales-page .analytics-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 620px) {
+    .retail-sales-page .etl-container,
+    .retail-sales-page .analytics-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .retail-sales-page .database-group {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .retail-sales-page .challenge-card {
+        grid-template-columns: 1fr;
+    }
+
+    .retail-sales-page .modal-content {
+        padding: 1.3rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .retail-sales-page .query-btn {
+        transition: none;
+    }
+}

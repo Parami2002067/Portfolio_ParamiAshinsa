@@ -1,0 +1,1396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+    <title>Camera Rental Management System | Case Study</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/projects.css">
+    <link rel="stylesheet" href="../css/retail-sales.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body class="project-page retail-sales-page">
+
+<!-- HEADER -->
+<header class="navbar">
+    <div class="nav-left">
+
+    <a href="javascript:history.back()" class="back-btn">
+
+        <i class="fas fa-arrow-left"></i>
+
+    </a>
+
+    <div class="logo">
+
+        <a href="../index.html">Parami<span>.</span></a>
+
+    </div>
+
+</div>
+
+    <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html#projects">Projects</a></li>
+    </ul>
+</header>
+
+
+<!-- PROJECT HERO -->
+<section class="project-hero project-hero--image retail-sales-hero">
+    <div class="project-hero__content">
+        <p class="project-hero__eyebrow">DATABASE DESIGN &amp; BUSINESS INTELLIGENCE</p>
+        <h1>Retail Sales Analytics Database</h1>
+        <p class="project-hero__subtitle">
+            Designing a normalized retail database and transforming sales data
+            into meaningful business insights using SQL, Python and Power BI.
+        </p>
+        <div class="project-hero__tags">
+            <span>MySQL</span>
+            <span>SQL</span>
+            <span>Python ETL</span>
+            <span>Power BI</span>
+        </div>
+    </div>
+</section>
+
+
+<!-- CONTENT -->
+<section class="project-details">
+
+<div class="block">
+
+<h1>Project Overview</h1>
+
+<p>
+
+The Retail Sales Analytics Database is a relational database designed to
+manage retail sales information efficiently. The database organizes
+customers, products, orders, and order details while minimizing
+redundancy through normalization.
+
+This project demonstrates database design principles, documentation
+standards, and preparation for future analytical reporting using SQL
+and Power BI.
+
+</p>
+
+</div>
+
+
+<!--Project Objectives-->
+<div class="block">
+    <h2>Project Objectives</h2>
+
+    <ul>
+        <li>Store customer information.</li>
+        <li>Manage product information.</li>
+        <li>Record customer orders.</li>
+        <li>Store product-level sales transactions.</li>
+        <li>Support future reporting and analytics.</li>
+    </ul>
+</div>
+
+<!--Database structure-->
+
+<div class="block">
+
+    <h1>Database Structure</h1>
+
+    <p>
+        The database consists of four normalized tables designed to
+        manage customers, products, orders, and order details while
+        maintaining referential integrity.
+    </p>
+
+    <div class="excel-image">
+        <img src="../images/TableDetailsSQL.png"
+             alt="Retail Sales Database Schema">
+    </div>
+
+</div>
+
+<!--Table Summary-->
+<div class="block">
+    <h2>Table Summary</h2>
+    <table class="ba-table">
+        <tr>
+            <th>Table</th>
+            <th>Purpose</th>
+            <th>Primary key</th>
+        </tr>
+        <tr>
+            <td>Customer</td>
+            <td>Store customer information</td>
+            <td>Customer_ID</td>
+        </tr>
+        <tr>
+            <td>Product</td>
+            <td>Store product information</td>
+            <td>Product_ID</td>
+        </tr>
+        <tr>
+            <td>Orders</td>
+            <td>Stores order details and shipping information</td>
+            <td>Order_ID</td>
+        </tr>
+        <tr>
+            <td>Order_Details</td>
+            <td>Stores individual products within each order</td>
+            <td>OrderDetail_ID</td>
+        </tr>
+    </table>
+</div>
+
+<!--Relationship description-->
+<div class="block">
+    <h2>Relationship description</h2><br>
+    <h4>1. Customer → Orders</h4>
+    <ul>
+        <li>One customer can place multiple orders.</li>
+        <li>Each order belongs to one customer.</li>
+    </ul><br>
+    <h4>2. Orders → Order_Detail</h4>
+    <ul>
+        <li>One order can contain multiple products.</li>
+        <li>Each product in an order is stored as a separate record.</li>
+    </ul><br>
+    <h4>3. Product → Order_Detail</h4>
+    <ul>
+        <li>One product can appear in many orders.</li>
+    </ul>
+</div>
+
+<!--norma;ization-->
+<div class="block">
+    <h2>Normalization</h2>
+    <p>
+        The database was normalized to Third Normal Form (3NF) to eliminate redundant data, 
+        maintain consistency, and improve update efficiency. Customer, Product, Order, and Order 
+        Detail information are stored in separate tables linked through primary and foreign keys.
+    </p>
+</div>
+
+<!--Constraints-->
+<div class="block">
+    <h2>Constraints</h2>
+    <ul>
+        <li>Primary keys uniquely identify each record.</li>
+        <li>Foreign keys maintain referential integrity.</li>
+        <li>Mandatory fields are defined using NOT NULL constraints</li>
+    </ul>
+</div>
+
+<!--Data dictionary-->
+    <div class="block">
+        <h1>Data Dictionary</h1>
+
+        <p>The data dictionary defines the structure of the Retail Sales Analytics
+        database by documenting each table, attribute, data type, key constraints, 
+        and business meaning. It serves as a reference for developers, analysts, and 
+        stakeholders to ensure consistency and data integrity.</p>
+
+        <table class="ba-table">
+
+            <tr>
+                <th>Table</th>
+                <th>Column</th>
+                <th>Data Type</th>
+                <th>PK/FK</th>
+                <th>nullable</th>
+                <th>Description</th>
+            </tr>
+
+            <tr>
+                <td>Customer</td>
+                <td>Customer_ID</td>
+                <td>VARCHAR(50)</td>
+                <td>PK</td>
+                <td>No</td>
+                <td>Unique customer identifier</td>
+            </tr>
+
+            <tr>
+                <td>Customer</td>
+                <td>Customer_Name</td>
+                <td>VARCHAR(100)</td>
+                <td>-</td>
+                <td>No</td>
+                <td>Customer's full name</td>    
+            </tr>
+
+            <tr>
+                <td>Customer</td>
+                <td>Segment</td>
+                <td>VARCHAR(50)</td>
+                <td>-</td>
+                <td>No</td>
+                <td>The segment which customer belongs</td>
+            </tr>
+
+            <tr>
+                <td>Product</td>
+                <td>Product_ID</td>
+                <td>VARCHAR(50)</td>
+                <td>PK</td>
+                <td>No</td>
+                <td>Unique product identifier</td>
+            </tr>
+
+            <tr>
+                <td>Product</td>
+                <td>Product_Name</td>
+                <td>VARCHAR(200)</td>
+                <td>-</td>
+                <td>No</td>
+                <td>Product’s name</td>
+            </tr>
+            <tr>
+                <td>Product</td>
+                <td>Category</td>
+                <td>VARCHAR(100)</td>
+                <td>-</td>
+                <td>No</td>
+                <td>Category the product belong</td>
+            </tr>
+            <tr>
+                <td>Product</td>
+                <td>Sub_Category</td>
+                <td>VARCHAR(100)</td>
+                <td>-</td>
+                <td>No</td>
+                <td>Sub category the product belong</td>
+            </tr>
+            <tr>
+                <td>Orders</td>
+                <td>Order_ID</td>
+                <td>VARCHAR(50)</td>
+                <td>PK</td>
+                <td>No</td>
+                <td>Unique order identifier</td>
+            </tr>
+            <tr>
+                <td>Orders</td>
+                <td>Order_Date</td>
+                <td>DATE</td>
+                <td>-</td>
+                <td>No</td>
+                <td>Date which the order was placed</td>
+            </tr>
+            <tr>
+                <td>Orders</td>
+                <td>Customer_ID</td>
+                <td>VARCHAR(50)</td>
+                <td>FK</td>
+                <td>No</td>
+                <td>Identify the customer who placed the order</td>
+            </tr>
+            <tr>
+                <td>Orders</td>
+                <td>Country</td>
+                <td>VARCHAR(100)</td>
+                <td>-</td>
+                <td>No</td>
+                <td>Country order is delivered</td>
+            </tr>
+            <tr>
+                <td>Orders</td>
+                <td>Region</td>
+                <td>VARCHAR(100)</td>
+                <td>-</td>
+                <td>No</td>
+                <td>Region order is delivered</td>
+            </tr>
+            <tr>
+                <td>Orders</td>
+                <td>City</td>
+                <td>VARCHAR(100)</td>
+                <td>-</td>
+                <td>No</td>
+                <td>City order is delivered</td>
+            </tr>
+            <tr>
+                <td>Orders</td>
+                <td>State</td>
+                <td>VARCHAR(100)</td>
+                <td>-</td>
+                <td>No</td>
+                <td>State order is delivered</td>
+            </tr>
+            <tr>
+                <td>Orders</td>
+                <td>Postal_Code</td>
+                <td>VARCHAR(100)</td>
+                <td>-</td>
+                <td>No</td>
+                <td>Postal code order is delivered</td>
+            </tr>
+            <tr>
+                <td>Orders</td>
+                <td>Ship_Date</td>
+                <td>DATE</td>
+                <td>-</td>
+                <td>Yes</td>
+                <td>Shipping date order is delivered</td>
+            </tr>
+            <tr>
+                <td>Orders</td>
+                <td>Ship_Mode</td>
+                <td>VARCHAR(100)</td>
+                <td>-</td>
+                <td>No</td>
+                <td>Shipping mode order is delivered</td>
+            </tr>
+            <tr>
+                <td>Order_Detail</td>
+                <td>OrderDetail_ID</td>
+                <td>VARCHAR(50)</td>
+                <td>PK</td>
+                <td>No</td>
+                <td>Unique order detail identifier</td>
+            </tr>
+            <tr>
+                <td>Order_Detail</td>
+                <td>Order_ID</td>
+                <td>VARCHAR(50)</td>
+                <td>FK</td>
+                <td>No</td>
+                <td>Identify the order related to the order detail</td>
+            </tr>
+            <tr>
+                <td>Order_Detail</td>
+                <td>Product_ID</td>
+                <td>VARCHAR(50)</td>
+                <td>FK</td>
+                <td>No</td>
+                <td>Identify the product belongs to the order</td>
+            </tr>
+            <tr>
+                <td>Order_Detail</td>
+                <td>Sales</td>
+                <td>DECIMAL(10,2)</td>
+                <td>-</td>
+                <td>No</td>
+                <td>Sales amount of the relevant product of the relevant order</td>
+            </tr>
+            <tr>
+                <td>Order_Detail</td>
+                <td>Quantity</td>
+                <td>INT</td>
+                <td>-</td>
+                <td>No</td>
+                <td>Quantity of the relevant product of the relevant order</td>
+            </tr>
+            <tr>
+                <td>Order_Detail</td>
+                <td>Discount</td>
+                <td>DECIMAL(5,2)</td>
+                <td>-</td>
+                <td>No</td>
+                <td>Discount the customer got</td>
+            </tr>
+            <tr>
+                <td>Order_Detail</td>
+                <td>Profit</td>
+                <td>DECIMAL(10,2)</td>
+                <td>-</td>
+                <td>No</td>
+                <td>Profit of the relevant product of the relevant order</td>
+            </tr>
+
+        </table>
+    </div><br>
+
+    <!--ETL PROCESS-->
+    <!-- =========================
+     ETL PROCESS
+========================= -->
+
+<section class="etl-section">
+<div class="block">
+
+        <h1>ETL Process</h1>
+        
+    
+    <p>
+            The raw retail dataset was extracted from the Kaggle Superstore dataset,
+            validated for data quality issues, transformed into a normalized structure,
+            and finally loaded into the Retail Sales Analytics database.
+    </p><br>
+
+    <div class="etl-container">
+
+        <div class="etl-card">
+            <div class="etl-icon">📥</div>
+            <h3>Extract</h3>
+
+            <ul>
+                <li>Imported the Kaggle Superstore CSV into a staging table.</li>
+                <li>Preserved the original dataset without modifications.</li>
+                <li>Used the staging table as the source for all transformations.</li>
+            </ul>
+        </div><br>
+
+        <div class="etl-card">
+            <div class="etl-icon">🔍</div>
+
+            <h3>Validate</h3>
+
+            <ul>
+                <li>Checked duplicate Product IDs.</li>
+                <li>Verified missing values.</li>
+                <li>Validated Customer and Order identifiers.</li>
+                <li>Detected inconsistent Product ID → Product Name mappings.</li>
+            </ul>
+        </div><br>
+
+        <div class="etl-card">
+
+            <div class="etl-icon">⚙️</div>
+
+            <h3>Transform</h3>
+
+            <ul>
+                <li>Normalized the source dataset.</li>
+                <li>Separated Customer, Product, Orders and Order Detail entities.</li>
+                <li>Resolved duplicate Product IDs during loading.</li>
+                <li>Prepared the dataset for analytical queries.</li>
+            </ul>
+
+        </div><br>
+
+        <div class="etl-card">
+
+            <div class="etl-icon">💾</div>
+
+            <h3>Load</h3>
+
+            <ul>
+                <li>Loaded cleaned records into normalized tables.</li>
+                <li>Maintained primary and foreign key relationships.</li>
+                <li>Verified successful record insertion.</li>
+                <li>Prepared the database for business analytics.</li>
+            </ul>
+
+        </div>
+
+    </div>
+</div>
+
+</section>
+
+<!--ETL process flow-->
+
+<section class="etl-section2">
+
+<h2>Data Pipeline Architecture</h2>
+
+<p class="etl-description">
+    The data pipeline transforms raw Superstore data into analytics-ready 
+    relational tables using Python ETL and SQL transformations.
+</p>
+
+
+<div class="vertical-etl-flow">
+
+
+    <div class="etl-card2">
+        <div class="etl-icon">📄</div>
+        <h3>Raw Dataset</h3>
+        <p>
+            Original Superstore CSV containing sales transactions.
+        </p>
+    </div>
+
+
+    <div class="vertical-arrow">↓</div>
+
+
+    <div class="etl-card2">
+        <div class="etl-icon">🧹</div>
+        <h3>Data Cleaning</h3>
+        <p>
+            Handle missing values, formatting issues and data validation.
+        </p>
+    </div>
+
+
+    <div class="vertical-arrow">↓</div>
+
+
+    <div class="etl-card2">
+        <div class="etl-icon">🐍</div>
+        <h3>Python ETL Pipeline</h3>
+        <p>
+            Pandas processes CSV data and MySQL Connector loads records.
+        </p>
+    </div>
+
+
+    <div class="vertical-arrow">↓</div>
+
+
+    <div class="etl-card">
+        <div class="etl-icon">🗄️</div>
+        <h3>Staging Table</h3>
+        <p>
+            Clean dataset stored in MySQL staging layer.
+        </p>
+    </div>
+
+
+    <div class="vertical-arrow">↓</div>
+
+
+    <div class="etl-card">
+        <div class="etl-icon">⚙️</div>
+        <h3>SQL Transformation</h3>
+        <p>
+            Normalize staging data into relational tables.
+        </p>
+    </div>
+
+
+    <div class="vertical-arrow">↓</div>
+
+
+    <div class="database-group">
+
+        <div class="mini-card">👤 Customer</div>
+        <div class="mini-card">📦 Product</div>
+        <div class="mini-card">🛒 Orders</div>
+        <div class="mini-card">🧾 Order Detail</div>
+
+    </div>
+
+
+    <div class="vertical-arrow">↓</div>
+
+
+    <div class="etl-card">
+        <div class="etl-icon">📊</div>
+        <h3>Power BI Dashboard</h3>
+        <p>
+            Business insights and analytical reporting.
+        </p>
+    </div>
+
+
+</div>
+
+</section>
+
+<!--Sample Data Population-->
+<div class="block">
+    <h1>Sample Data Population</h1>
+
+    <p>
+        To validate the database design, the normalized tables were populated using the
+        cleaned Superstore dataset.<br>
+
+        The data loading process involved extracting records from the staging table and 
+        inserting them into the corresponding relational tables.
+    </p>
+    <br><h2>Population Workflow</h2><br>
+
+    <div class="vertical-etl-flow">
+    
+        <h3>superstore_staging</h3>
+    
+    <div class="vertical-arrow">↓</div>
+
+    <div class="etl-card">
+    <div class="database-group">
+
+        <div class="mini-card">👤 Customer</div>
+        <div class="mini-card">📦 Product</div>
+        <div class="mini-card">🛒 Orders</div>
+        <div class="mini-card">🧾 Order Detail</div>
+
+    </div>
+    </div>
+    </div>
+
+    <br><h2>Data Population Summary</h2>
+    <table class="ba-table">
+        <tr>
+            <th>Table</th>
+            <th>Records</th>
+        </tr>
+        <tr>
+            <td>Customer</td>
+            <td>793</td>
+        </tr>
+        <tr>
+            <td>Product</td>
+            <td>1862</td>
+        </tr>
+        <tr>
+            <td>Orders</td>
+            <td>5009</td>
+        </tr>
+        <tr>
+            <td>Order_Detail</td>
+            <td>9994</td>
+        </tr>
+
+    </table>
+
+    <div class="excel-image">
+        <img src="../images/OrdersTablesSample.png"
+             alt="Orders table sample population">
+        <p>Figure : Orders table sample population </p>
+    </div>
+
+</div>
+
+<!--quality-section-->
+
+<section class="quality-section">
+
+<div class="block">
+    <h2>Data Quality Validation</h2>
+
+    <div class="quality-card">
+
+        <br><h3>Validation Checks Performed</h3>
+
+        <ul>
+
+            <li>Duplicate Primary Key Detection</li>
+
+            <li>Null Value Validation</li>
+
+            <li>Product Consistency Verification</li>
+
+            <li>Record Count Verification</li>
+
+        </ul>
+
+    </div>
+
+</div>
+
+</section>
+
+<!--sql-validation-->
+
+<div class="block">
+
+<section class="sql-validation-section">
+<div class="block">
+        <h2>SQL Validation Queries</h2>
+        <p>
+            SQL queries used to validate data quality, identify inconsistencies,
+            and ensure reliable database loading.
+        </p>
+   
+
+
+    <!-- Query Card 01 -->
+    <div class="sql-card">
+
+        <div class="sql-card-header">
+
+            <div>
+                <span class="query-number">01</span>
+                <h3>Duplicate Product ID Validation</h3>
+            </div>
+
+            <span class="query-type">Data Quality Check</span>
+
+        </div>
+
+
+        <p class="query-description">
+            Identifies duplicate product identifiers before inserting data
+            into the normalized product table.
+        </p>
+
+
+        <div class="code-container">
+
+            <div class="code-header">
+                <span>SQL</span>
+            </div>
+
+
+<pre>
+<code>
+SELECT 
+    Product_ID,
+    COUNT(*) AS Duplicate_Count
+FROM staging_sales
+GROUP BY Product_ID
+HAVING COUNT(*) > 1;
+</code>
+</pre>
+
+        </div>
+
+
+        <div class="output-box">
+
+            <h4>Query Result</h4>
+
+            <img src="../images/duplicate_PrimaryKey.png" 
+                 alt="SQL query output">
+
+        </div>
+
+
+    </div>
+
+
+
+
+    <!-- Query Card 02 -->
+    <div class="sql-card">
+
+        <div class="sql-card-header">
+
+            <div>
+                <span class="query-number">02</span>
+                <h3>NULL Value Detection</h3>
+            </div>
+
+            <span class="query-type">Data Cleaning</span>
+
+        </div>
+
+
+        <p class="query-description">
+            Checks missing values that may affect database consistency.
+        </p>
+
+
+        <div class="code-container">
+
+            <div class="code-header">
+                <span>SQL</span>
+            </div>
+
+
+<pre>
+<code>
+SELECT *
+FROM staging_sales
+WHERE Customer_ID IS NULL
+OR Product_ID IS NULL;
+</code>
+</pre>
+
+        </div>
+
+
+        <div class="output-box">
+
+            <h4>Query Result</h4>
+
+            <img src="../images/nullValidation.png" 
+                 alt="SQL null validation result">
+
+        </div>
+
+
+    </div>
+
+</div>
+
+<!-- Query Card 02 -->
+    <div class="sql-card">
+
+        <div class="sql-card-header">
+
+            <div>
+                <span class="query-number">01</span>
+                <h3>Check Orders Consistency</h3>
+            </div>
+
+            <span class="query-type">Check Orders Consistency</span>
+
+        </div>
+
+
+        <p class="query-description">
+           Verifies the duplicated Order_IDs don't have conflicting values.
+        </p>
+
+
+        <div class="code-container">
+
+            <div class="code-header">
+                <span>SQL</span>
+            </div>
+
+
+<pre>
+<code>
+SELECT Order_ID,
+	COUNT(DISTINCT Customer_ID) AS Customers,
+    COUNT(DISTINCT Order_Date) AS OrderDates,
+    COUNT(DISTINCT Ship_Date) AS ShipDates,
+    COUNT(DISTINCT Ship_Mode) AS ShipModes,
+    COUNT(DISTINCT Country) AS Countries,
+    COUNT(DISTINCT Region) AS Regions,
+    COUNT(DISTINCT State) AS States,
+    COUNT(DISTINCT City) AS Cities,
+    COUNT(DISTINCT Postal_Code) AS PostalCodes
+    FROM superstore_staging GROUP BY Order_ID
+    HAVING Customers>1
+		OR OrderDates>1
+        OR ShipDates>1
+        OR ShipModes>1
+        OR Countries>1
+        OR Regions>1
+        OR States>1
+        OR Cities>1
+        OR PostalCodes>1;
+</code>
+</pre>
+
+        </div>
+
+
+        <div class="output-box">
+
+            <h4>Query Result</h4>
+
+            <img src="../images/OrderConsistency.png" 
+                 alt="SQL query output">
+
+        </div>
+
+
+    </div>
+</section>
+</div>
+
+<!--Data Format Transformation-->
+
+<div class="block">
+
+<section class="sql-validation-section">
+<div class="block">
+        <h2>Data Format Transformation</h2>
+        <p>
+            <b>Issue identified : </b> The raw dataset stored Order_Date and Ship_Date
+            values as text fields, while the database schema required SQL DATE data type.
+        </p><br>
+   
+
+
+    <!-- Query Card 01 -->
+    <div class="sql-card">
+
+        <div class="sql-card-header">
+
+            <div>
+                <h4>Transformation Applied</h4><br>
+            </div>
+
+        </div>
+        <div class="code-container">
+
+            <div class="code-header">
+                <span>SQL</span>
+            </div>
+
+
+<pre>
+<code>
+INSERT INTO Orders(
+    Order_ID,
+    Order_Date,
+    Customer_ID,
+    Country,
+    Region,
+    City,
+    State,
+    Postal_Code,
+    Ship_Date,
+    Ship_Mode
+)
+SELECT 
+    Order_ID,
+    STR_TO_DATE(MIN(Order_Date), '%m/%d/%Y'),
+    MIN(Customer_ID),
+    MIN(Country),
+    MIN(Region),
+    MIN(City),
+    MIN(State),
+    MIN(Postal_Code),
+    STR_TO_DATE(MIN(Ship_Date), '%m/%d/%Y'),
+    MIN(Ship_Mode)
+FROM superstore_staging
+GROUP BY Order_ID;
+</code>
+</pre>
+</div>
+</div>
+
+<div class="block">
+    <h4>Purpose</h4>
+    <ul>
+        <li>Converted string based dates into SQL compatible DATE formats</li>
+        <li>Ensured successful insertion into Orders table</li>
+        <li>Improved consistency for future date based analysis</li>
+    </ul>
+</div>
+
+        <div class="output-box">
+
+            <h4>Before Transformation</h4>
+
+            <img src="../images/before_OrderDate.png" 
+                 alt="before output">
+
+        </div>
+        <div class="output-box">
+
+            <h4>After Transformation</h4>
+
+            <img src="../images/After_OrderDate.png" 
+                 alt="After output">
+
+        </div>
+
+<!--SQL analytics-->
+
+<section class="sql-analytics" id="sql-analytics">
+
+    <div class="section-header">
+        <h2>SQL Analytics</h2>
+        <p>
+            Explore SQL queries used to extract meaningful business insights from
+            the Retail Sales Analytics database.
+        </p>
+    </div>
+
+
+    <!-- Executive KPI -->
+
+    <div class="analytics-category">
+
+        <h3>📊 Executive KPI Analysis</h3>
+
+        <div class="analytics-grid">
+
+            <div class="query-card">
+
+                <div class="query-icon">💰</div>
+
+                <h4>Total Sales</h4>
+
+                <p>
+                    Calculates the total revenue generated from all orders.
+                </p>
+
+                <button class="query-btn" data-query="totalSales">
+                    Explore Query →
+                </button>
+
+            </div>
+
+
+
+            <div class="query-card">
+
+                <div class="query-icon">📈</div>
+
+                <h4>Total Profit</h4>
+
+                <p>
+                    Calculates the overall business profit.
+                </p>
+
+                <button class="query-btn" data-query="totalProfit">
+                    Explore Query →
+                </button>
+
+            </div>
+
+
+
+            <div class="query-card">
+
+                <div class="query-icon">🛒</div>
+
+                <h4>Average Order Value</h4>
+
+                <p>
+                    Measures the average revenue generated per order.
+                </p>
+
+                <button class="query-btn" data-query="averageOrder">
+                    Explore Query →
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Product Analysis -->
+
+    <div class="analytics-category">
+
+        <h3>📦 Product Analysis</h3>
+
+        <div class="analytics-grid">
+
+            <div class="query-card">
+
+                <div class="query-icon">🏆</div>
+
+                <h4>Top Selling Products</h4>
+
+                <p>
+                    Identifies products with the highest sales.
+                </p>
+
+                <button class="query-btn" data-query="topProducts">
+                    Explore Query →
+                </button>
+
+            </div>
+
+
+
+            <div class="query-card">
+
+                <div class="query-icon">📦</div>
+
+                <h4>Category Performance</h4>
+
+                <p>
+                    Compares sales across product categories.
+                </p>
+
+                <button class="query-btn" data-query="categorySales">
+                    Explore Query →
+                </button>
+
+            </div>
+
+              <div class="query-card">
+
+        <div class="query-icon">🌍</div>
+
+            <h4>Sales by Region</h4>
+
+            <p>
+                 Compare total sales revenue generated across different regions.
+            </p>
+
+            <button class="query-btn" data-query="salesByRegion">
+                Explore Query →
+            </button>
+
+        </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- Customer Analysis -->
+
+    <div class="analytics-category">
+
+        <h3>👥 Customer Analysis</h3>
+
+        <div class="analytics-grid">
+
+            <div class="query-card">
+
+                <div class="query-icon">⭐</div>
+
+                <h4>Top Customers</h4>
+
+                <p>
+                    Finds customers generating the highest sales.
+                </p>
+
+                <button class="query-btn" data-query="topCustomers">
+                    Explore Query →
+                </button>
+
+            </div>
+
+
+
+            <div class="query-card">
+
+                <div class="query-icon">👥</div>
+
+                <h4>Customer Segments</h4>
+
+                <p>
+                    Compares sales across customer segments.
+                </p>
+
+                <button class="query-btn" data-query="segments">
+                    Explore Query →
+                </button>
+
+            </div>
+
+        </div>
+
+      
+    </div>
+
+</section>
+<!--Dashboard-->
+
+    <div class="block dashboard-showcase">
+        <h1>Power BI Dashboard</h1><br>
+        <h3>Power BI dashboard page 1</h3>
+
+        <img src="../images/dashboradSQL1.png" alt="dashboard"
+             style="width:100%; border-radius:10px; margin-top:10px;">
+
+        <p style="color:#B8C5D6; font-size:14px;">
+            Figure: Power BI dashboard page 1 for retail sales analytics system
+        </p>
+    </div>
+    <div class="block">
+        <h3>Power BI dashboard page 2</h3>
+
+        <img src="../images/dashboardSQL2.png" alt="dashboard"
+             style="width:100%; border-radius:10px; margin-top:10px;">
+
+        <p style="color:#B8C5D6; font-size:14px;">
+            Figure: Power BI dashboard page 2 for retail sales analytics system
+        </p>
+    </div>
+    
+
+<!--challenge-section-->
+
+<div class="block">
+  <h1>Challenges & Solutions</h1>
+        <p>Key data challenges identified during the ETL process and the solutions implemented.</p>
+    </div>
+
+<section class="challenges-section">
+    <div class="block">
+    <div class="challenge-container">
+
+        <!-- Challenge 1 -->
+        <div class="challenge-card">
+            <div class="challenge-icon">
+                <i class="fa-solid fa-key"></i>
+            </div>
+
+            <div class="challenge-content">
+                <h3>Duplicate Product IDs</h3>
+
+                <h4>Challenge</h4>
+                <p>
+                    Duplicate Product_ID values were identified during data loading,
+                    causing conflicts with primary key requirements in the Product table.
+                </p>
+
+                <h4 class="solution-title">Solution</h4>
+                <p>
+                    Analyzed the source data and redesigned the database structure by
+                    separating product information from transaction records to maintain
+                    normalization and data integrity.
+                </p>
+            </div>
+        </div>
+
+
+        <!-- Challenge 2 -->
+        <div class="challenge-card">
+            <div class="challenge-icon">
+                <i class="fa-solid fa-calendar-days"></i>
+            </div>
+
+            <div class="challenge-content">
+                <h3>Inconsistent Date Formats</h3>
+
+                <h4>Challenge</h4>
+                <p>
+                    Order_Date and Ship_Date values were stored as text fields,
+                    while the database schema required SQL DATE data types.
+                </p>
+
+                <h4 class="solution-title">Solution</h4>
+                <p>
+                    Applied SQL date transformation using STR_TO_DATE() and validated
+                    converted values before inserting records into the Orders table.
+                </p>
+            </div>
+        </div>
+
+
+        <!-- Challenge 3 -->
+        <div class="challenge-card">
+            <div class="challenge-icon">
+                <i class="fa-solid fa-shield-halved"></i>
+            </div>
+
+            <div class="challenge-content">
+                <h3>Failed data import attempt</h3>
+
+                <h4>Challenge</h4>
+                <p>
+                    Initially, I attempted to import the Superstore CSV file directly into MySQL 
+                    using the LOAD DATA LOCAL INFILE command. However, MySQL returned an access 
+                    restriction 
+                    error: LOAD DATA LOCAL INFILE file request rejected due to restrictions on access
+
+                    This prevented direct CSV loading into the staging table.
+                </p>
+
+                <h4 class="solution-title">Solution</h4>
+                <p>
+                    Instead of relying on MySQL's local file import feature, I implemented a 
+                    Python-based ETL approach using Pandas and MySQL Connector.
+
+                    The solution workflow was:
+                <ol>
+                    <li>Read the cleaned CSV file using Pandas.</li>
+                    <li>Establish a connection between Python and MySQL.</li>
+                    <li>Insert the dataset into the superstore_staging table programmatically.</li>
+                    <li>Verify the imported records in MySQL.</li>
+                </ol>
+
+                    This approach provided a more flexible and reproducible data loading process.
+                </p>
+            </div>
+        </div>
+
+    </div>
+    </div>
+
+</div>
+</section>
+
+    <!--Technologies-->
+
+    <div class="block">
+
+    <h1>Technologies & Skills</h1>
+
+    <p>
+        The following tools and concepts were used during the design and documentation
+        of the Retail Sales Analytics Database.
+    </p><br>
+
+    <h3>Tools</h3>
+
+    <div class="tech-list">
+
+        <span>MySQL</span>
+        <span>SQL</span>
+        <span>Draw.io</span>
+
+    </div>
+
+    <br>
+
+    <h3>Database Concepts</h3>
+
+    <div class="tech-list">
+
+        <span>Relational Database Design</span>
+        <span>Data Modeling</span>
+        <span>Database Specification</span>
+        <span>Data Dictionary</span>
+        <span>Normalization (3NF)</span>
+        <span>Primary Keys</span>
+        <span>Foreign Keys</span>
+        <span>Referential Integrity</span>
+
+    </div>
+
+</div>
+
+        <!-- 1. Current progress -->
+    <div class="block">
+
+<h2>Current Progress</h2>
+
+<ul>
+
+<li>✔ Database Specification</li>
+
+<li>✔ Data Dictionary</li>
+
+<li>✔ ETL Process</li>
+
+<li>✔ SQL Table Creation</li>
+
+<li>✔ Sample Data Population</li>
+
+<li>✔ SQL Queries</li>
+
+<li>✔ Power BI Dashboard</li>
+
+</ul>
+
+</div>
+
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <h3>Parami Ashinsa</h3>
+
+        <p>
+            ICT Undergraduate | Aspiring Business & Data Analyst
+        </p>
+
+        <div class="footer-socials">
+
+            <a href="https://www.linkedin.com/in/paramiashinsa" target="_blank">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/Parami2002067"><i class="fab fa-github"></i></a>
+            <a href="mailto:ashinsaparami2002@gmail.com">
+                <i class="fas fa-envelope"></i>
+            </a>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 All Rights Reserved
+        </p>
+
+    </div>
+
+</footer>
+
+<!-- SQL Analytics Modal -->
+
+<div id="sqlModal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="close-modal">&times;</span>
+
+        <div id="modalBody">
+
+            <!-- JavaScript will load content here -->
+
+        </div>
+
+    </div>
+
+</div>
+<script src="../JavaScript/script.js"></script>
+
+</body>
+</html>
