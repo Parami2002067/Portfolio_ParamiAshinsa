@@ -5,9 +5,28 @@
   remain owned by projects.css.
 */
 
+
+
 .retail-sales-page {
     --retail-blue: #3b82f6;
     --retail-cyan: #38bdf8;
+
+    --pw-bg: #070D1C;
+    --pw-surface: #101A30;
+    --pw-surface-2: #14213B;
+    --pw-text: #F5F7FF;
+    --pw-muted: #AAB8CC;
+    --pw-blue: #60A5FA;
+    --pw-purple: #A78BFA;
+    --pw-border: rgba(148, 163, 184, 0.17);
+
+    margin: 0;
+    background: var(--pw-bg);
+    color: var(--pw-text);
+    font-family: 'Poppins', sans-serif;
+    overflow-x: clip;
+
+
 }
 
 /* Hero image: save the generated image as:
@@ -407,3 +426,49 @@
         transition: none;
     }
 }
+
+/* CONTENT CONTAINER */
+.case-content {
+    width: min(1080px, 100%);
+    margin: 0 auto;
+    padding: 95px 30px;
+}
+
+.case-section { margin-bottom: 100px; }
+
+.section-intro h2,
+.section-heading h2,
+.objective-panel h2,
+.tech-panel h2,
+.outcome-panel h2 {
+    margin: 14px 0;
+    color: #F7F9FF;
+    font-size: clamp(30px, 4vw, 43px);
+    line-height: 1.15;
+    letter-spacing: -1.2px;
+}
+
+.section-intro h2 span,
+.section-heading h2 span,
+.outcome-panel h2 span {
+    color: #93A9F8;
+}
+
+.overview-section {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 65px;
+    align-items: start;
+}
+
+.overview-copy p,
+.objective-panel p,
+.section-heading > p,
+.tech-panel p,
+.outcome-layout > p {
+    color: var(--pw-muted);
+    font-size: 14px;
+    line-height: 1.95;
+}
+
+.overview-copy p:first-child { margin-top: 0; }

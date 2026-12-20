@@ -1,0 +1,114 @@
+/* Creative Portfolio page-specific styles; load after styles.css and projects.css. */
+.creative-portfolio-page { --creative-purple:#a78bfa; --creative-purple-bright:#c4b5fd; }
+
+/* NAVIGATION */
+.case-navbar {
+    position: absolute;
+    z-index: 20;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 22px 7%;
+    background: linear-gradient(180deg, rgba(4, 9, 22, .85), transparent);
+}
+
+.case-nav-inner,
+.case-brand-group,
+.case-navbar nav {
+    display: flex;
+    align-items: center;
+}
+
+.case-nav-inner {
+    justify-content: space-between;
+    max-width: 1440px;
+    margin: auto;
+}
+
+.case-brand-group { gap: 15px; }
+
+.case-back {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    color: #DCEBFF;
+    border: 1px solid rgba(96, 165, 250, .55);
+    border-radius: 50%;
+    transition: .25s ease;
+}
+
+.case-back:hover {
+    color: #07111F;
+    background: var(--pw-blue);
+    transform: translateX(-3px);
+}
+
+.case-brand {
+    color: #fff;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: -.7px;
+}
+
+.case-brand span { color: var(--pw-blue); }
+
+.case-navbar nav { gap: 30px; }
+
+.case-navbar nav a {
+    color: #D6DFEF;
+    font-size: 14px;
+    transition: color .2s ease;
+}
+
+.case-navbar nav a:hover { color: var(--pw-blue); }
+/* HERO IMAGE
+   Change the file path below if you use a different hero image.
+   Expected location: ../images/project-heroes/creative-portfolio-hero.png
+*/
+.creative-portfolio-page {
+    --creative-hero-image: url("../images/Thumbnails/creativePortfolioHero.png");
+}
+
+.creative-hero {
+    background-image:
+        linear-gradient(90deg, rgba(5,4,18,.88) 0%, rgba(9,5,28,.62) 43%, rgba(9,5,28,.12) 100%),
+        var(--creative-hero-image);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.creative-portfolio-page .project-hero__eyebrow,.creative-portfolio-page .showcase-kicker {color:var(--creative-purple-bright);letter-spacing:.16em;}
+.creative-portfolio-page .project-hero__tags span,.creative-portfolio-page .tech-list span {border-color:rgba(167,139,250,.28);}
+.showcase-tabs {display:flex;flex-wrap:wrap;gap:.75rem;margin:2rem 0 1.75rem;}
+.showcase-tab {appearance:none;border:1px solid rgba(167,139,250,.32);border-radius:999px;padding:.75rem 1.2rem;color:#d8d2ec;background:rgba(139,92,246,.08);font:inherit;font-size:.92rem;font-weight:500;cursor:pointer;transition:all .2s ease;}
+.showcase-tab:hover {border-color:var(--creative-purple);color:#fff;transform:translateY(-2px);}
+.showcase-tab.is-active {color:#fff;border-color:transparent;background:linear-gradient(135deg,#7c3aed,#a78bfa);box-shadow:0 8px 28px rgba(124,58,237,.24);}
+.showcase-tab:focus-visible {outline:3px solid rgba(196,181,253,.65);outline-offset:3px;}
+.creative-showcase[hidden] {display:none;}
+.showcase-heading {display:flex;align-items:end;justify-content:space-between;gap:1rem;margin:.5rem 0 1.25rem;}
+.showcase-kicker {margin:0 0 .4rem;font-size:.72rem;font-weight:600;}
+.showcase-heading h3 {margin:0 0 .35rem;color:#fff;font-size:clamp(1.35rem,2.5vw,1.8rem);}
+.showcase-heading p:last-child {margin:0;color:rgba(226,221,240,.75);}
+.creative-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 1.25rem;
+}
+.creative-work-card {margin:0;overflow:hidden;border:1px solid rgba(167,139,250,.2);border-radius:18px;background:rgba(17,12,35,.72);box-shadow:0 14px 34px rgba(0,0,0,.2);}
+.creative-work-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 620px;
+    object-fit: contain;
+    object-position: center;
+    background: rgba(5,4,18,.55);
+    transition: filter .35s ease;
+}
+.creative-work-card:hover img {filter:brightness(.88);}
+.creative-work-card figcaption {padding:.9rem 1rem;color:#f2edff;font-size:.9rem;font-weight:500;}
+@media(max-width:700px){.creative-gallery{grid-template-columns:1fr}.showcase-tabs{gap:.5rem}.showcase-tab{padding:.65rem .9rem;font-size:.82rem}.showcase-heading{align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){.creative-work-card img,.showcase-tab{transition:none}}

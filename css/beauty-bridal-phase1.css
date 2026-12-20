@@ -26,7 +26,118 @@
 }
 
 /* HERO */
-.beauty-hero {
+
+/* =================================
+   BEAUTY BRIDAL HERO
+================================= */
+
+.beauty-bridal-hero {
+    min-height: 520px;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(15, 10, 12, 0.88) 0%,
+            rgba(15, 10, 12, 0.65) 42%,
+            rgba(15, 10, 12, 0.08) 100%
+        ),
+        url("../images/Thumbnails/beautyBrideHero.png");
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+
+    padding: 80px 8%;
+}
+
+/* Hero content */
+
+.beauty-bridal-hero .project-hero__content {
+    max-width: 620px;
+    position: relative;
+    z-index: 1;
+}
+
+/* Responsive design */
+
+@media (max-width: 768px) {
+    .beauty-bridal-hero {
+        min-height: 460px;
+        padding: 70px 6%;
+
+        background-position: 65% center;
+
+        background-image:
+            linear-gradient(
+                90deg,
+                rgba(15, 10, 12, 0.88),
+                rgba(15, 10, 12, 0.55)
+            ),
+            url("../images/Thumbnails/beautyBrideHero.png");
+    }
+}
+
+/* BEAUTY BRIDAL HERO CONTENT */
+
+.beauty-bridal-hero {
+    justify-content: flex-start;
+    text-align: left;
+}
+
+.beauty-bridal-hero .project-hero__content {
+    max-width: 570px;
+    text-align: left;
+    margin-left: 4%;
+}
+
+.beauty-bridal-hero .project-hero__eyebrow {
+    letter-spacing: 2px;
+    font-size: 0.78rem;
+    margin-bottom: 14px;
+}
+
+.beauty-bridal-hero h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    line-height: 1.1;
+    margin-bottom: 18px;
+}
+
+.beauty-bridal-hero .project-hero__subtitle {
+    max-width: 480px;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.beauty-bridal-hero .project-hero__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: flex-start;
+}
+
+.beauty-bridal-hero .project-hero__tags span {
+    padding: 8px 14px;
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 30px;
+    font-size: 0.78rem;
+    background: rgba(255,255,255,0.08);
+}
+
+@media (max-width: 768px) {
+    .beauty-bridal-hero .project-hero__content {
+        margin-left: 0;
+    }
+
+    .beauty-bridal-hero h1 {
+        font-size: 2.5rem;
+    }
+}
+
+/*.beauty-hero {
     padding-bottom: 48px;
     background: radial-gradient(
         circle at 50% 12%,
@@ -62,7 +173,7 @@
     color: var(--beauty-text);
     font-size: 15px;
     line-height: 1.8;
-}
+}*/
 
 .beauty-tags {
     display: flex;

@@ -1,0 +1,473 @@
+/* ==========================================================
+   GARMENT DEFECT DETECTION — PAGE-SPECIFIC STYLES
+   Load after the shared styles.css
+========================================================== */
+
+.garment-defect-page {
+    --garment-blue: #60a5fa;
+    --garment-blue-bright: #38bdf8;
+    --garment-blue-soft: rgba(96, 165, 250, 0.10);
+    --garment-border: rgba(96, 165, 250, 0.20);
+    --garment-muted: #b7c5d8;
+}
+
+/* HERO */
+.garment-defect-page .garment-hero {
+    min-height: 510px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: clamp(72px, 9vw, 112px) 8%;
+    text-align: left;
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(3, 12, 27, 0.94) 0%,
+            rgba(5, 22, 43, 0.78) 42%,
+            rgba(5, 22, 43, 0.18) 100%
+        ),
+        url("../images/Thumbnails/garmentDefectHero.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+
+.garment-hero .project-hero__content {
+    width: min(100%, 650px);
+    margin: 0;
+    text-align: left;
+    position: relative;
+    z-index: 1;
+}
+
+.garment-hero .project-hero__eyebrow {
+    display: inline-block;
+    margin-bottom: 16px;
+    color: #a9d8ff;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+}
+
+.garment-hero h1 {
+    margin: 0 0 17px;
+    color: #fff;
+    font-size: clamp(2.55rem, 5.8vw, 4.35rem);
+    line-height: 1.05;
+    letter-spacing: -0.045em;
+}
+
+.garment-hero .project-hero__subtitle {
+    max-width: 540px;
+    margin: 0 0 26px;
+    color: rgba(235, 245, 255, 0.88);
+    font-size: clamp(1rem, 1.5vw, 1.12rem);
+    line-height: 1.75;
+}
+
+.garment-hero .project-hero__tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 9px;
+}
+
+.garment-hero .project-hero__tags span {
+    padding: 8px 13px;
+    border: 1px solid rgba(147, 197, 253, 0.34);
+    border-radius: 999px;
+    background: rgba(8, 35, 64, 0.42);
+    color: #e5f3ff;
+    font-size: 0.76rem;
+    backdrop-filter: blur(8px);
+}
+
+/* PROJECT SNAPSHOT */
+.garment-defect-page .garment-snapshot {
+    width: min(1080px, calc(100% - 48px));
+    margin: -1px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    border: 1px solid var(--garment-border);
+    border-top: 0;
+    border-radius: 0 0 15px 15px;
+    background: rgba(8, 17, 35, 0.88);
+    overflow: hidden;
+}
+
+.garment-defect-page .snapshot-item {
+    min-width: 0;
+    padding: 23px 25px;
+    text-align: center;
+}
+
+.garment-defect-page .snapshot-item + .snapshot-item {
+    border-left: 1px solid var(--garment-border);
+}
+
+.garment-defect-page .snapshot-label {
+    display: block;
+    margin-bottom: 8px;
+    color: #9db4d0;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+}
+
+.garment-defect-page .snapshot-item strong {
+    display: block;
+    color: #f3f8ff;
+    font-size: 1.02rem;
+}
+
+.garment-defect-page .snapshot-item small {
+    display: block;
+    margin-top: 5px;
+    color: var(--garment-muted);
+    font-size: 0.78rem;
+}
+
+/* CONTENT WIDTH AND SECTION RHYTHM */
+.garment-defect-page .project-details {
+    width: min(1080px, calc(100% - 48px));
+    margin: 0 auto;
+    padding: 62px 0 84px;
+}
+
+.garment-defect-page .project-details > .block {
+    margin: 0 0 48px;
+    padding: 0 0 36px;
+    border: 0;
+    border-bottom: 1px solid rgba(96, 165, 250, 0.15);
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    transition: none;
+}
+
+.garment-defect-page .project-details > .block:hover {
+    border-color: rgba(96, 165, 250, 0.15);
+    box-shadow: none;
+    transform: none;
+}
+
+.garment-defect-page .project-details h2,
+.garment-defect-page .workflow-heading h2 {
+    margin: 0 0 16px;
+    color: #f3f8ff;
+    font-size: clamp(1.35rem, 2.5vw, 1.8rem);
+    letter-spacing: -0.025em;
+    line-height: 1.25;
+}
+
+.garment-defect-page .project-details p,
+.garment-defect-page .project-details li {
+    color: var(--garment-muted);
+    line-height: 1.85;
+}
+
+.garment-defect-page .project-details p {
+    max-width: 960px;
+}
+
+.garment-defect-page .project-details ul,
+.garment-defect-page .project-details ol {
+    padding-left: 1.25rem;
+}
+
+.garment-defect-page .project-details li {
+    padding: 3px 0;
+}
+
+.garment-defect-page .project-details strong {
+    color: #e7f2ff;
+}
+
+.garment-defect-page .project-details em {
+    color: #9eb5d0;
+}
+
+/* CLEAN TABLES */
+.garment-defect-page .ba-table {
+    width: 100%;
+    margin: 22px 0 8px;
+    border-collapse: collapse;
+    border: 1px solid var(--garment-border);
+    background: rgba(8, 18, 36, 0.45);
+    overflow: hidden;
+}
+
+.garment-defect-page .ba-table th {
+    padding: 15px 17px;
+    background: rgba(59, 130, 246, 0.13);
+    color: #eaf4ff;
+    text-align: left;
+    font-size: 0.88rem;
+    font-weight: 650;
+}
+
+.garment-defect-page .ba-table td {
+    padding: 14px 17px;
+    border-top: 1px solid rgba(96, 165, 250, 0.13);
+    color: var(--garment-muted);
+    line-height: 1.65;
+    vertical-align: top;
+}
+
+.garment-defect-page .ba-table tr:hover td {
+    background: rgba(96, 165, 250, 0.045);
+}
+
+/* IMAGE EVIDENCE */
+.garment-defect-page .excel-image {
+    margin: 24px 0 8px;
+    padding: 0;
+    border: 1px solid var(--garment-border);
+    border-radius: 13px;
+    background: rgba(7, 17, 34, 0.65);
+    overflow: hidden;
+}
+
+.garment-defect-page .excel-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 680px;
+    object-fit: contain;
+    object-position: center;
+}
+
+/* MODEL WORKFLOW SHOWCASE */
+.garment-defect-page .workflow-showcase {
+    margin: 68px 0 58px;
+    padding: 0 0 42px;
+    border: 0;
+    border-bottom: 1px solid rgba(96, 165, 250, 0.16);
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+}
+
+.garment-defect-page .workflow-heading {
+    max-width: 760px;
+    margin-bottom: 26px;
+}
+
+.garment-defect-page .workflow-heading h2 {
+    font-size: clamp(1.8rem, 3.5vw, 2.45rem);
+    margin-bottom: 12px;
+}
+
+.garment-defect-page .workflow-heading p {
+    color: var(--garment-muted);
+    line-height: 1.8;
+}
+
+/* Workflow tabs — restrained navigation */
+.garment-defect-page .workflow-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 30px 0 24px;
+    padding-bottom: 13px;
+    border-bottom: 1px solid var(--garment-border);
+}
+
+.garment-defect-page .workflow-tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 11px 15px;
+    border: 1px solid transparent;
+    border-radius: 9px;
+    background: transparent;
+    color: #b9c9dc;
+    font: inherit;
+    font-size: 0.86rem;
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.garment-defect-page .workflow-tab i {
+    color: #80bfff;
+}
+
+.garment-defect-page .workflow-tab:hover,
+.garment-defect-page .workflow-tab.active {
+    border-color: var(--garment-border);
+    background: var(--garment-blue-soft);
+    color: #f4f9ff;
+}
+
+.garment-defect-page .workflow-tab:focus-visible {
+    outline: 2px solid var(--garment-blue-bright);
+    outline-offset: 3px;
+}
+
+/* Workflow content: one strong visual, one clear explanation */
+.garment-defect-page .workflow-panel {
+    display: grid;
+    grid-template-columns: minmax(260px, 0.78fr) minmax(0, 1.45fr);
+    gap: clamp(24px, 4vw, 48px);
+    align-items: center;
+    padding: 18px 0 28px;
+}
+
+.garment-defect-page .workflow-panel[hidden] {
+    display: none !important;
+}
+
+.garment-defect-page .workflow-info {
+    padding: 8px 0;
+}
+
+.garment-defect-page .workflow-number {
+    display: inline-block;
+    margin-bottom: 13px;
+    color: #82c4ff;
+    font-size: 0.72rem;
+    font-weight: 750;
+    letter-spacing: 0.16em;
+}
+
+.garment-defect-page .workflow-info h3 {
+    margin: 0 0 13px;
+    color: #f2f7ff;
+    font-size: clamp(1.3rem, 2.5vw, 1.75rem);
+    line-height: 1.3;
+}
+
+.garment-defect-page .workflow-info p {
+    color: var(--garment-muted);
+    line-height: 1.8;
+}
+
+.garment-defect-page .workflow-models {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.garment-defect-page .workflow-models span {
+    padding: 7px 10px;
+    border: 1px solid rgba(96, 165, 250, 0.2);
+    border-radius: 6px;
+    background: rgba(59, 130, 246, 0.07);
+    color: #cfe5ff;
+    font-size: 0.75rem;
+}
+
+.garment-defect-page .workflow-image {
+    min-width: 0;
+    margin: 0;
+    padding: 12px;
+    border: 1px solid var(--garment-border);
+    border-radius: 13px;
+    background: rgba(7, 17, 34, 0.72);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.18);
+}
+
+.garment-defect-page .workflow-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 570px;
+    object-fit: contain;
+    border-radius: 7px;
+}
+
+.garment-defect-page .workflow-image p {
+    margin: 12px 4px 2px;
+    color: #91a8c4;
+    font-size: 0.76rem;
+    line-height: 1.5;
+}
+
+/* PROJECT LINKS */
+.garment-defect-page .project-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 12px;
+    margin: 58px 0 8px;
+}
+
+.garment-defect-page .project-btn {
+    border-radius: 9px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.garment-defect-page .project-btn:hover {
+    transform: translateY(-2px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 850px) {
+    .garment-defect-page .workflow-panel {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 640px) {
+    .garment-defect-page .garment-hero {
+        min-height: 460px;
+        padding: 68px 7%;
+        background-position: 62% center;
+        background-image:
+            linear-gradient(
+                90deg,
+                rgba(3, 12, 27, 0.94) 0%,
+                rgba(5, 22, 43, 0.82) 58%,
+                rgba(5, 22, 43, 0.42) 100%
+            ),
+            url("../images/project-heroes/garment-defect-hero.png");
+    }
+
+    .garment-hero h1 {
+        font-size: 2.45rem;
+    }
+
+    .garment-defect-page .garment-snapshot {
+        width: calc(100% - 32px);
+        grid-template-columns: 1fr;
+        border-top: 1px solid var(--garment-border);
+        border-radius: 0 0 12px 12px;
+    }
+
+    .garment-defect-page .snapshot-item {
+        padding: 16px 18px;
+    }
+
+    .garment-defect-page .snapshot-item + .snapshot-item {
+        border-left: 0;
+        border-top: 1px solid var(--garment-border);
+    }
+
+    .garment-defect-page .project-details {
+        width: calc(100% - 36px);
+        padding-top: 42px;
+    }
+
+    .garment-defect-page .ba-table {
+        display: block;
+        overflow-x: auto;
+        white-space: normal;
+    }
+
+    .garment-defect-page .workflow-tabs {
+        gap: 5px;
+    }
+
+    .garment-defect-page .workflow-tab {
+        padding: 9px 10px;
+        font-size: 0.78rem;
+    }
+
+    .garment-defect-page .project-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}

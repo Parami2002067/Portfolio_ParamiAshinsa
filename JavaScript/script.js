@@ -826,3 +826,24 @@ if ("IntersectionObserver" in window) {
     });
 
 }
+
+document.addEventListener("DOMContentLoaded", () => {
+    const tabs = document.querySelectorAll(".showcase-tab");
+    const panels = document.querySelectorAll(".creative-showcase");
+
+    tabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+            const category = tab.dataset.showcase;
+
+            tabs.forEach((item) => {
+                const active = item === tab;
+                item.classList.toggle("is-active", active);
+                item.setAttribute("aria-selected", String(active));
+            });
+
+            panels.forEach((panel) => {
+                panel.hidden = panel.id !== `showcase-${category}`;
+            });
+        });
+    });
+});
