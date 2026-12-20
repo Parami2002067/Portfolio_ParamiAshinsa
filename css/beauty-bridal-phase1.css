@@ -1,0 +1,663 @@
+/* ======================================================
+   BEAUTY BRIDAL - PHASE 1
+   Portfolio-consistent additional styles.
+
+   Colour palette intentionally matches ../css/styles.css:
+   Background: #050816
+   Primary blue: #3B82F6
+   Light blue: #60A5FA
+   Body text: #B8C5D6
+   Panel navy: #10162F / #10162F with transparency
+
+   Global components reused from styles.css:
+   .navbar, .nav-left, .back-btn, .logo, .nav-links,
+   .project-hero, .project-title, .project-details,
+   .block, .ba-table, .footer
+====================================================== */
+
+:root {
+    --beauty-bg: #050816;
+    --beauty-panel: rgba(16, 22, 47, 0.58);
+    --beauty-panel-strong: #10162F;
+    --beauty-primary: #3B82F6;
+    --beauty-accent: #60A5FA;
+    --beauty-text: #B8C5D6;
+    --beauty-border: rgba(59, 130, 246, 0.22);
+}
+
+/* HERO */
+.beauty-hero {
+    padding-bottom: 48px;
+    background: radial-gradient(
+        circle at 50% 12%,
+        rgba(59, 130, 246, 0.13),
+        transparent 44%
+    );
+}
+
+.beauty-eyebrow,
+.beauty-section-label {
+    display: inline-block;
+    color: var(--beauty-accent);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+.beauty-hero .project-title h1 {
+    color: #ffffff;
+    font-size: clamp(40px, 7vw, 62px);
+    letter-spacing: 0.3px;
+}
+
+.beauty-hero .project-title p {
+    color: var(--beauty-primary);
+    font-size: 17px;
+}
+
+.beauty-hero-description {
+    max-width: 680px;
+    margin: 22px auto 0;
+    color: var(--beauty-text);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.beauty-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 9px;
+    margin-top: 24px;
+}
+
+.beauty-tags span,
+.beauty-next-status {
+    padding: 7px 13px;
+    border: 1px solid var(--beauty-border);
+    border-radius: 30px;
+    color: #ffffff;
+    background: rgba(59, 130, 246, 0.08);
+    font-size: 11px;
+}
+
+/* PROJECT SNAPSHOT */
+.beauty-overview-strip {
+    width: min(100% - 16%, 1050px);
+    margin: 0 auto 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border: 1px solid var(--beauty-border);
+    border-radius: 14px;
+    overflow: hidden;
+    background: var(--beauty-panel);
+}
+
+.beauty-overview-item {
+    padding: 22px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    text-align: center;
+}
+
+.beauty-overview-item + .beauty-overview-item {
+    border-left: 1px solid var(--beauty-border);
+}
+
+.beauty-overview-label {
+    color: var(--beauty-text);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.beauty-overview-item strong {
+    color: #ffffff;
+    font-size: 17px;
+}
+
+.beauty-overview-item small {
+    color: var(--beauty-text);
+    font-size: 11px;
+}
+
+/* DOCUMENTATION CONTENT */
+.beauty-details {
+    max-width: 1050px;
+}
+
+.beauty-details .block {
+    padding: 28px;
+    margin-bottom: 26px;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 14px;
+    background: var(--beauty-panel);
+}
+
+.beauty-details .block h2,
+.beauty-next-phase h2 {
+    color: #ffffff;
+    font-size: 25px;
+    margin-bottom: 16px;
+}
+
+.beauty-details .block p {
+    margin-bottom: 13px;
+}
+
+.beauty-details .block p:last-child {
+    margin-bottom: 0;
+}
+
+/* INFORMATION CALLOUTS */
+.beauty-callout {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin: 20px 0;
+    padding: 18px;
+    border-left: 3px solid var(--beauty-primary);
+    border-radius: 8px;
+    background: rgba(59, 130, 246, 0.08);
+}
+
+.beauty-callout > i {
+    color: var(--beauty-accent);
+    font-size: 19px;
+    margin-top: 3px;
+}
+
+.beauty-callout p {
+    margin: 0 !important;
+}
+
+.beauty-note {
+    color: var(--beauty-text) !important;
+    font-size: 12px !important;
+    font-style: italic;
+}
+
+.beauty-vision {
+    padding: 22px;
+    border: 1px solid var(--beauty-border);
+    border-radius: 10px;
+    color: #ffffff !important;
+    background: rgba(59, 130, 246, 0.07);
+    font-size: 18px !important;
+    line-height: 1.8 !important;
+}
+
+/* OBJECTIVES AND SCOPE CARDS */
+.beauty-objective-grid,
+.beauty-scope-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.beauty-objective-card,
+.beauty-scope-card {
+    padding: 20px;
+    border: 1px solid var(--beauty-border);
+    border-radius: 11px;
+    background: rgba(16, 22, 47, 0.72);
+    transition: transform 0.25s ease, border-color 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.beauty-objective-card:hover,
+.beauty-scope-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(59, 130, 246, 0.65);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
+.beauty-objective-card > span {
+    color: var(--beauty-accent);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.beauty-objective-card h3,
+.beauty-scope-card h3 {
+    margin: 9px 0;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.beauty-objective-card p {
+    margin: 0 !important;
+    font-size: 13px !important;
+}
+
+/* TABLES: retain the same navy and blue treatment as .ba-table */
+.beauty-details .ba-table {
+    table-layout: fixed;
+}
+
+.beauty-details .ba-table th:first-child,
+.beauty-details .ba-table td:first-child {
+    width: 105px;
+    white-space: nowrap;
+}
+
+.beauty-details .ba-table th {
+    color: var(--beauty-primary);
+    background: #10162F;
+}
+
+.beauty-details .ba-table tr:hover {
+    background: rgba(59, 130, 246, 0.08);
+}
+
+/* SCOPE CONTENT */
+.beauty-scope-card {
+    padding: 22px;
+}
+
+.beauty-scope-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.beauty-scope-heading i {
+    color: var(--beauty-accent);
+    font-size: 20px;
+}
+
+.beauty-scope-heading h3 {
+    margin: 0;
+}
+
+.beauty-scope-card ul {
+    padding-left: 20px;
+}
+
+.beauty-scope-card li {
+    margin-bottom: 7px;
+    color: var(--beauty-text);
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+/* OUT-OF-SCOPE ITEMS */
+.beauty-exclusion-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 18px 0;
+}
+
+.beauty-exclusion-list p {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 0 !important;
+    padding: 13px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.035);
+    font-size: 13px !important;
+}
+
+.beauty-exclusion-list i {
+    color: var(--beauty-accent);
+    margin-top: 4px;
+}
+
+/* PROJECT DELIVERABLES */
+.beauty-deliverables {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+}
+
+.beauty-deliverables span {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: var(--beauty-text);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.beauty-deliverables i {
+    color: var(--beauty-accent);
+    margin-top: 3px;
+}
+
+/* NEXT PHASE */
+.beauty-next-phase {
+    padding: 30px;
+    border: 1px solid var(--beauty-border);
+    border-radius: 14px;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        rgba(59, 130, 246, 0.10),
+        rgba(16, 22, 47, 0.55)
+    );
+}
+
+.beauty-next-phase p {
+    max-width: 650px;
+    margin: 0 auto 18px;
+    color: var(--beauty-text);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.beauty-next-status {
+    display: inline-block;
+    color: var(--beauty-accent);
+}
+
+/* RESPONSIVE LAYOUT */
+@media (max-width: 768px) {
+    .beauty-overview-strip {
+        width: 90%;
+        grid-template-columns: 1fr;
+    }
+
+    .beauty-overview-item + .beauty-overview-item {
+        border-left: 0;
+        border-top: 1px solid var(--beauty-border);
+    }
+
+    .beauty-details {
+        padding: 30px 5% 70px;
+    }
+
+    .beauty-details .block {
+        padding: 21px 17px;
+    }
+
+    .beauty-objective-grid,
+    .beauty-scope-grid,
+    .beauty-exclusion-list,
+    .beauty-deliverables {
+        grid-template-columns: 1fr;
+    }
+
+    .beauty-details .ba-table {
+        font-size: 12px;
+    }
+
+    .beauty-details .ba-table th,
+    .beauty-details .ba-table td {
+        padding: 10px 8px;
+        overflow-wrap: anywhere;
+    }
+
+    .beauty-details .ba-table th:first-child,
+    .beauty-details .ba-table td:first-child {
+        width: 75px;
+        white-space: normal;
+    }
+
+    .beauty-hero-description {
+        padding: 0 7%;
+    }
+}
+
+@media (max-width: 480px) {
+    .beauty-hero .project-title h1 {
+        font-size: 39px;
+    }
+
+    .beauty-hero .project-title p {
+        font-size: 14px;
+    }
+
+    .beauty-tags span {
+        font-size: 10px;
+    }
+
+    .beauty-details .block h2,
+    .beauty-next-phase h2 {
+        font-size: 22px;
+    }
+}
+
+/* ==============================
+   TABLE TEXT SPACING FIX
+============================== */
+
+.beauty-details .ba-table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+.beauty-details .ba-table th,
+.beauty-details .ba-table td {
+    padding: 15px 16px;
+    line-height: 1.7;
+    font-style: normal;
+    vertical-align: middle;
+    letter-spacing: normal;
+    word-spacing: normal;
+    overflow-wrap: break-word;
+}
+
+.beauty-details .ba-table th {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.beauty-details .ba-table td {
+    font-size: 14px;
+    font-weight: 400;
+}
+
+/* Stakeholder table column widths */
+.beauty-details .ba-table th:first-child,
+.beauty-details .ba-table td:first-child {
+    width: 25%;
+}
+
+
+/* ==========================================
+   PHASE 2 - STAKEHOLDER ANALYSIS
+========================================== */
+
+/* Subheadings inside documentation blocks */
+.beauty-subheading {
+    margin: 24px 0 12px;
+    color: var(--beauty-accent);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* Responsive table wrapper */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    margin: 14px 0 20px;
+    -webkit-overflow-scrolling: touch;
+}
+
+.table-responsive .ba-table {
+    min-width: 650px;
+    margin: 0;
+}
+
+/* Stakeholder expectation cards */
+.beauty-stakeholder-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.beauty-stakeholder-card {
+    padding: 22px;
+    border: 1px solid var(--beauty-border);
+    border-radius: 11px;
+    background: rgba(16, 22, 47, 0.72);
+    transition: transform 0.25s ease,
+                border-color 0.25s ease;
+}
+
+.beauty-stakeholder-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(59, 130, 246, 0.65);
+}
+
+.beauty-stakeholder-card > i {
+    color: var(--beauty-accent);
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.beauty-stakeholder-card h3 {
+    color: #ffffff;
+    font-size: 16px;
+    margin: 0 0 12px;
+}
+
+.beauty-stakeholder-card ul {
+    padding-left: 19px;
+    margin: 0;
+}
+
+.beauty-stakeholder-card li {
+    color: var(--beauty-text);
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 7px;
+}
+
+/* Phase 2 responsive adjustments */
+@media (max-width: 768px) {
+    .beauty-stakeholder-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .table-responsive .ba-table {
+        min-width: 620px;
+    }
+}
+
+
+/* ==================================
+   PROFESSIONAL STAKEHOLDER TABLE
+================================== */
+
+.beauty-details .stakeholder-table {
+    width: 100%;
+    min-width: 850px;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+.beauty-details .stakeholder-table th,
+.beauty-details .stakeholder-table td {
+    padding: 15px 14px;
+    text-align: left;
+    vertical-align: top;
+    line-height: 1.6;
+    font-size: 13px;
+    font-style: normal;
+    letter-spacing: normal;
+    overflow-wrap: break-word;
+}
+
+/* Column proportions */
+.beauty-details .stakeholder-table th:nth-child(1),
+.beauty-details .stakeholder-table td:nth-child(1) {
+    width: 8%;
+}
+
+.beauty-details .stakeholder-table th:nth-child(2),
+.beauty-details .stakeholder-table td:nth-child(2) {
+    width: 21%;
+}
+
+.beauty-details .stakeholder-table th:nth-child(3),
+.beauty-details .stakeholder-table td:nth-child(3) {
+    width: 12%;
+}
+
+.beauty-details .stakeholder-table th:nth-child(4),
+.beauty-details .stakeholder-table td:nth-child(4) {
+    width: 14%;
+}
+
+.beauty-details .stakeholder-table th:nth-child(5),
+.beauty-details .stakeholder-table td:nth-child(5) {
+    width: 45%;
+}
+
+/* Responsive horizontal scrolling */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 10px;
+}
+
+.beauty-details .stakeholder-table tbody tr:hover {
+    background: rgba(59, 130, 246, 0.08);
+}
+
+
+/* ==================================
+   CLEAN STAKEHOLDER TABLE
+================================== */
+
+.beauty-details .stakeholder-table {
+    width: 100%;
+    min-width: 0;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+.beauty-details .stakeholder-table th,
+.beauty-details .stakeholder-table td {
+    padding: 12px 10px;
+    text-align: left;
+    vertical-align: top;
+    line-height: 1.6;
+    font-size: 13px;
+    font-style: normal;
+    overflow-wrap: anywhere;
+}
+
+/* Column proportions */
+.beauty-details .stakeholder-table th:nth-child(1),
+.beauty-details .stakeholder-table td:nth-child(1) {
+    width: 8%;
+}
+
+.beauty-details .stakeholder-table th:nth-child(2),
+.beauty-details .stakeholder-table td:nth-child(2) {
+    width: 21%;
+}
+
+.beauty-details .stakeholder-table th:nth-child(3),
+.beauty-details .stakeholder-table td:nth-child(3) {
+    width: 12%;
+}
+
+.beauty-details .stakeholder-table th:nth-child(4),
+.beauty-details .stakeholder-table td:nth-child(4) {
+    width: 14%;
+}
+
+.beauty-details .stakeholder-table th:nth-child(5),
+.beauty-details .stakeholder-table td:nth-child(5) {
+    width: 45%;
+}
+
+/* Remove horizontal scrollbar */
+.table-responsive {
+    width: 100%;
+    overflow-x: visible;
+}
+

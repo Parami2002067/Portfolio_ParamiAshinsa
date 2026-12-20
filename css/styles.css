@@ -6582,3 +6582,560 @@ img {
         transition: none;
     }
 }
+
+
+
+
+/* EXCEL CINEMATIC HERO */
+
+.excel-cinematic-hero {
+    position: relative;
+    width: 100%;
+    min-height: 570px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 80px 8%;
+    overflow: hidden;
+
+    text-align: left;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(4, 14, 12, 0.98) 0%,
+            rgba(4, 14, 12, 0.92) 35%,
+            rgba(4, 14, 12, 0.45) 65%,
+            rgba(4, 14, 12, 0.08) 100%
+        ),
+        url("../images/Thumbnails/excelHero.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* TEXT CONTENT */
+
+.excel-cinematic-hero .excel-hero-content {
+    position: relative;
+    z-index: 2;
+
+    width: 55%;
+    max-width: 650px;
+
+    text-align: left;
+}
+
+.excel-cinematic-hero .excel-category {
+    color: #86EFAC;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.excel-cinematic-hero h1 {
+    color: #FFFFFF;
+    font-size: clamp(42px, 5vw, 68px);
+    font-weight: 800;
+    line-height: 1.12;
+    margin: 22px 0;
+}
+
+.excel-cinematic-hero p {
+    color: #D1D5DB;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 540px;
+}
+
+.excel-cinematic-hero .excel-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 28px;
+}
+
+.excel-cinematic-hero .excel-tech span {
+    color: #BBF7D0;
+    font-size: 12px;
+    padding: 9px 14px;
+
+    border: 1px solid rgba(74, 222, 128, 0.4);
+    border-radius: 25px;
+    background: rgba(22, 101, 52, 0.3);
+    backdrop-filter: blur(8px);
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .excel-cinematic-hero {
+        min-height: 620px;
+        padding: 80px 7%;
+
+        background-position: 65% center;
+
+        background-image:
+            linear-gradient(
+                90deg,
+                rgba(4, 14, 12, 0.96),
+                rgba(4, 14, 12, 0.72)
+            ),
+            url("../images/project-heroes/excel-mini-projects-hero.png");
+    }
+
+    .excel-cinematic-hero .excel-hero-content {
+        width: 100%;
+    }
+
+    .excel-cinematic-hero h1 {
+        font-size: 42px;
+    }
+}
+
+
+/* =================================
+   EXCEL HERO - CONTENT ALIGNMENT
+================================= */
+
+.excel-cinematic-hero {
+    width: 100%;
+    min-height: 570px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 80px 0;
+    box-sizing: border-box;
+}
+
+/* Match project-details container */
+
+.excel-cinematic-hero .excel-hero-content {
+    width: 100%;
+    max-width: 900px;
+
+    margin: 0 auto;
+
+    /* Same horizontal padding as project-details */
+    padding: 0 8%;
+
+    box-sizing: border-box;
+
+    text-align: left;
+}
+
+/* Keep heading and description aligned */
+
+.excel-cinematic-hero h1 {
+    text-align: left;
+}
+
+.excel-cinematic-hero p {
+    text-align: left;
+}
+
+/* FINAL EXCEL HERO REFINEMENTS */
+
+.excel-cinematic-hero {
+    background-position: left center;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(4, 14, 12, 0.99) 0%,
+            rgba(4, 14, 12, 0.94) 38%,
+            rgba(4, 14, 12, 0.65) 53%,
+            rgba(4, 14, 12, 0.08) 100%
+        ),
+        url("../images/Thumbnails/excelHero.png");
+}
+
+.excel-cinematic-hero .excel-hero-content {
+    max-width: 900px;
+}
+
+.excel-cinematic-hero .excel-hero-content > * {
+    max-width: 500px;
+}
+
+
+/* ==========================================
+   EXCEL MINI PROJECTS - PAGE REDESIGN
+========================================== */
+
+.excel-page {
+    background: #080D20;
+    color: #FFFFFF;
+}
+
+/* MAIN CONTENT */
+
+.excel-content-wrapper {
+    width: 100%;
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 70px 30px 90px;
+    box-sizing: border-box;
+}
+
+/* SECTION HEADINGS */
+
+.excel-page .section-heading {
+    max-width: 650px;
+    margin-bottom: 35px;
+}
+
+.excel-page .section-label {
+    color: #86EFAC;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.excel-page .section-heading h2 {
+    font-size: clamp(28px, 4vw, 38px);
+    margin: 12px 0;
+    color: #FFFFFF;
+}
+
+.excel-page .section-heading p {
+    color: #B8C5D6;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* INTRODUCTION */
+
+.excel-introduction {
+    margin-bottom: 90px;
+}
+
+.excel-overview-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.excel-overview-item {
+    padding: 25px;
+    text-align: center;
+
+    background: rgba(16, 22, 47, 0.7);
+    border: 1px solid #1E293B;
+    border-radius: 14px;
+
+    transition: 0.3s ease;
+}
+
+.excel-overview-item:hover {
+    transform: translateY(-5px);
+    border-color: #4ADE80;
+    background: rgba(22, 101, 52, 0.12);
+}
+
+.excel-overview-item i {
+    color: #86EFAC;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.excel-overview-item h3 {
+    color: #FFFFFF;
+    font-size: 23px;
+    margin-bottom: 7px;
+}
+
+.excel-overview-item p {
+    color: #B8C5D6;
+    font-size: 13px;
+}
+
+/* PROJECT SECTION */
+
+.excel-projects-section {
+    margin-bottom: 90px;
+}
+
+.excel-project-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+
+    margin-bottom: 35px;
+    padding: 25px;
+
+    background: rgba(16, 22, 47, 0.72);
+    border: 1px solid #1E293B;
+    border-radius: 18px;
+
+    transition: 0.3s ease;
+}
+
+.excel-project-card:hover {
+    border-color: rgba(74, 222, 128, 0.55);
+    box-shadow: 0 12px 35px rgba(22, 163, 74, 0.08);
+}
+
+/* ALTERNATING LAYOUT */
+
+.excel-project-card.reverse .excel-project-image {
+    order: 2;
+}
+
+.excel-project-card.reverse .excel-project-info {
+    order: 1;
+}
+
+/* PROJECT IMAGE */
+
+.excel-project-image {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #10162F;
+}
+
+.excel-project-image img {
+    display: block;
+    width: 100%;
+    height: 290px;
+    object-fit: cover;
+
+    transition: transform 0.5s ease;
+}
+
+.excel-project-card:hover .excel-project-image img {
+    transform: scale(1.035);
+}
+
+.project-number {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+
+    padding: 8px 13px;
+    border-radius: 20px;
+
+    color: #FFFFFF;
+    background: rgba(5, 16, 12, 0.8);
+
+    font-size: 12px;
+    font-weight: 700;
+    backdrop-filter: blur(8px);
+}
+
+/* PROJECT INFORMATION */
+
+.project-type {
+    color: #86EFAC;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.excel-project-info h3 {
+    color: #FFFFFF;
+    font-size: 25px;
+    margin: 12px 0;
+}
+
+.project-description {
+    color: #B8C5D6;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.excel-project-info h4 {
+    color: #FFFFFF;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+/* FEATURE LIST */
+
+.excel-feature-list {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 22px;
+}
+
+.excel-feature-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+
+    color: #B8C5D6;
+    font-size: 13px;
+    line-height: 1.7;
+
+    margin-bottom: 9px;
+}
+
+.excel-feature-list i {
+    color: #4ADE80;
+    margin-top: 4px;
+}
+
+/* TECHNOLOGY TAGS */
+
+.excel-project-tools {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.excel-project-tools span {
+    padding: 7px 11px;
+
+    color: #BBF7D0;
+    background: rgba(22, 101, 52, 0.18);
+
+    border: 1px solid rgba(74, 222, 128, 0.25);
+    border-radius: 20px;
+
+    font-size: 11px;
+}
+
+/* PROJECT LINK */
+
+.excel-project-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+
+    padding: 11px 16px;
+
+    color: #07140C;
+    background: #86EFAC;
+
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+
+    transition: 0.3s ease;
+}
+
+.excel-project-link:hover {
+    background: #4ADE80;
+    transform: translateY(-2px);
+}
+
+/* CLOSING SECTION */
+
+.excel-closing {
+    padding: 45px 30px;
+    text-align: center;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(22, 163, 74, 0.15),
+            transparent 70%
+        );
+
+    border-top: 1px solid #1E293B;
+}
+
+.excel-closing > i {
+    color: #86EFAC;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.excel-closing h2 {
+    color: #FFFFFF;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.excel-closing p {
+    max-width: 650px;
+    margin: 0 auto 22px;
+
+    color: #B8C5D6;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.excel-closing a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #86EFAC;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.excel-closing a:hover {
+    color: #FFFFFF;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+
+    .excel-project-card {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .excel-project-card.reverse .excel-project-image,
+    .excel-project-card.reverse .excel-project-info {
+        order: initial;
+    }
+
+    .excel-project-image img {
+        height: auto;
+        max-height: 380px;
+        object-fit: contain;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .excel-content-wrapper {
+        padding: 55px 18px 70px;
+    }
+
+    .excel-overview-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .excel-project-card {
+        padding: 16px;
+        margin-bottom: 25px;
+    }
+
+    .excel-project-info h3 {
+        font-size: 22px;
+    }
+
+    .excel-closing {
+        padding: 35px 18px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .excel-project-card,
+    .excel-project-image img,
+    .excel-overview-item {
+        transition: none;
+    }
+
+}
+
+
+

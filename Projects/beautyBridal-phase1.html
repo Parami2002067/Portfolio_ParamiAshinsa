@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Beauty Bridal business analysis case study - Phase 1: Business Understanding and Project Initiation.">
+    <title>Beauty Bridal | Business Analysis Case Study</title>
+
+    <!-- Reuse the portfolio's existing global stylesheet -->
+    <link rel="stylesheet" href="../css/styles.css">
+
+    <!-- Additional styles only for the Beauty Bridal case study -->
+    <link rel="stylesheet" href="../css/beauty-bridal-phase1.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- NAVIGATION: Reuses existing portfolio classes -->
+    <header class="navbar">
+        <div class="nav-left">
+            <a href="javascript:history.back()" class="back-btn" aria-label="Go back">
+                <i class="fas fa-arrow-left"></i>
+            </a>
+            <div class="logo">
+                <a href="../index.html">Parami<span>.</span></a>
+            </div>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../index.html#projects">Projects</a></li>
+        </ul>
+    </header>
+
+    <main>
+        <!-- PROJECT HERO: Reuses project-hero and project-title -->
+        <section class="project-hero beauty-hero">
+            <div class="beauty-eyebrow">BUSINESS ANALYSIS &amp; UI/UX CASE STUDY</div>
+            <div class="project-title">
+                <h1>Beauty Bridal</h1>
+                <p>Bridal E-Commerce &amp; Boutique Management Platform</p>
+            </div>
+            <p class="beauty-hero-description">
+                A proposed hybrid bridal retail platform connecting online shopping
+                with personalized in-store boutique consultations.
+            </p>
+            <div class="beauty-tags">
+                <span>Business Analysis</span>
+                <span>UI/UX Design</span>
+                <span>Hybrid E-Commerce</span>
+                <span>Prototype</span>
+            </div>
+        </section>
+
+        <!-- PROJECT SNAPSHOT -->
+        <section class="beauty-overview-strip" aria-label="Project information">
+            <div class="beauty-overview-item">
+                <span class="beauty-overview-label">Business model</span>
+                <strong>Hybrid</strong>
+                <small>Online + Physical Boutique</small>
+            </div>
+            <div class="beauty-overview-item">
+                <span class="beauty-overview-label">Primary customers</span>
+                <strong>Brides &amp; Planners</strong>
+                <small>Two primary customer groups</small>
+            </div>
+            <div class="beauty-overview-item">
+                <span class="beauty-overview-label">Project scope</span>
+                <strong>UI/UX Prototype</strong>
+                <small>Supported by BA documentation</small>
+            </div>
+        </section>
+
+        <!-- MAIN DOCUMENTATION: Reuses project-details and block -->
+        <section class="project-details beauty-details">
+
+            <div class="block">
+                <span class="beauty-section-label">01 / INTRODUCTION</span>
+                <h2>Project Overview</h2>
+                <p>
+                    Beauty Bridal is a proposed bridal fashion retail business that offers
+                    wedding-related clothing and accessories through an integrated online
+                    shopping platform and a physical bridal boutique. The business primarily
+                    serves brides preparing for their weddings and wedding planners who assist
+                    clients with wedding preparations.
+                </p>
+                <p>
+                    Its product portfolio includes wedding dresses, bridesmaid dresses,
+                    bridal accessories, bridal footwear, wedding veils and jewellery.
+                    Customers can explore products online and make purchases through the
+                    website or at the physical boutique.
+                </p>
+                <p>
+                    The proposed platform will also allow customers to submit boutique
+                    consultation requests. Boutique staff will review these requests and
+                    approve or reject them based on availability. An administrative interface
+                    will support product, order, customer and appointment management.
+                </p>
+            </div>
+
+            <div class="block">
+                <span class="beauty-section-label">02 / BUSINESS NEED</span>
+                <h2>Business Problem</h2>
+                <p>
+                    Without a centralized digital platform, customers may experience
+                    difficulties accessing product information, checking availability,
+                    coordinating purchases and arranging boutique consultations. Managing
+                    online and in-store purchasing activities alongside appointment requests
+                    may also create operational challenges for boutique staff.
+                </p>
+                <div class="beauty-callout">
+                    <i class="fas fa-lightbulb"></i>
+                    <p>
+                        <strong>Proposed business need:</strong> Beauty Bridal requires a
+                        centralized digital solution that brings product discovery, purchasing,
+                        boutique consultation requests and administrative activities together.
+                    </p>
+                </div>
+                <p class="beauty-note">
+                    Research note: These challenges are initial business assumptions and have
+                    not yet been validated through interviews, surveys or other stakeholder research.
+                </p>
+            </div>
+
+            <div class="block">
+                <span class="beauty-section-label">03 / PROJECT DIRECTION</span>
+                <h2>Project Vision</h2>
+                <p class="beauty-vision">
+                    To create a convenient and connected bridal shopping experience by
+                    integrating online product discovery and purchasing with personalized
+                    physical boutique consultations.
+                </p>
+            </div>
+
+            <div class="block">
+                <span class="beauty-section-label">04 / EXPECTED OUTCOMES</span>
+                <h2>Business Objectives</h2>
+                <div class="beauty-objective-grid">
+                    <article class="beauty-objective-card">
+                        <span>BO-01</span>
+                        <h3>Improve product accessibility</h3>
+                        <p>Make bridal products easier to discover for brides and wedding planners.</p>
+                    </article>
+                    <article class="beauty-objective-card">
+                        <span>BO-02</span>
+                        <h3>Support multiple sales channels</h3>
+                        <p>Provide a convenient shopping experience through online and physical sales channels.</p>
+                    </article>
+                    <article class="beauty-objective-card">
+                        <span>BO-03</span>
+                        <h3>Improve customer engagement</h3>
+                        <p>Provide a structured process for requesting boutique consultations.</p>
+                    </article>
+                    <article class="beauty-objective-card">
+                        <span>BO-04</span>
+                        <h3>Improve operational coordination</h3>
+                        <p>Support coordination between online shopping and physical boutique activities.</p>
+                    </article>
+                    <article class="beauty-objective-card">
+                        <span>BO-05</span>
+                        <h3>Strengthen digital presence</h3>
+                        <p>Establish a consistent and professional digital presence for the business.</p>
+                    </article>
+                </div>
+            </div>
+
+            <div class="block">
+                <span class="beauty-section-label">05 / SYSTEM GOALS</span>
+                <h2>Proposed System Objectives</h2>
+                <table class="ba-table">
+                    <thead>
+                        <tr><th>ID</th><th>System objective</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>SO-01</td><td>Provide an online catalogue containing bridal products and their details.</td></tr>
+                        <tr><td>SO-02</td><td>Allow customers to search, filter and explore products.</td></tr>
+                        <tr><td>SO-03</td><td>Support an online shopping journey, including cart and checkout interfaces.</td></tr>
+                        <tr><td>SO-04</td><td>Allow customers to submit boutique appointment requests.</td></tr>
+                        <tr><td>SO-05</td><td>Enable staff to review and manage appointment requests.</td></tr>
+                        <tr><td>SO-06</td><td>Provide administrative interfaces for product, order and customer management.</td></tr>
+                        <tr><td>SO-07</td><td>Provide interfaces for managing product availability and inventory information.</td></tr>
+                        <tr><td>SO-08</td><td>Design a responsive and user-friendly UI/UX prototype.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="block">
+                <span class="beauty-section-label">06 / USERS &amp; STAKEHOLDERS</span>
+                <h2>Target Users and Their Needs</h2>
+                <table class="ba-table">
+                    <thead>
+                        <tr><th>Stakeholder</th><th>Primary needs</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Brides</td><td>Discover wedding products, compare options, shop and request consultations.</td></tr>
+                        <tr><td>Wedding planners</td><td>Browse products for clients, explore suitable options and coordinate consultations.</td></tr>
+                        <tr><td>Boutique staff</td><td>Review appointment requests and manage customer interactions.</td></tr>
+                        <tr><td>Boutique manager</td><td>Oversee products, orders, appointments and boutique activities.</td></tr>
+                        <tr><td>System administrator</td><td>Maintain platform information and manage system access.</td></tr>
+                    </tbody>
+                </table>
+                <p class="beauty-note">
+                    Brides and wedding planners are separate customer groups with potentially
+                    different needs. These differences will be explored during requirements elicitation.
+                </p>
+            </div>
+
+            <div class="block">
+                <span class="beauty-section-label">07 / PROJECT BOUNDARIES</span>
+                <h2>Project Scope</h2>
+                <p>
+                    This project focuses on business analysis documentation and the design of
+                    a UI/UX prototype. It does not include the development or deployment of a
+                    fully functional production application.
+                </p>
+
+                <div class="beauty-scope-grid">
+                    <article class="beauty-scope-card">
+                        <div class="beauty-scope-heading"><i class="fas fa-store"></i><h3>Customer Website</h3></div>
+                        <ul>
+                            <li>Homepage and product catalogue</li>
+                            <li>Product categories, search and filters</li>
+                            <li>Product details</li>
+                            <li>Shopping cart and checkout screens</li>
+                            <li>Customer account and order history</li>
+                        </ul>
+                    </article>
+                    <article class="beauty-scope-card">
+                        <div class="beauty-scope-heading"><i class="fas fa-calendar-check"></i><h3>Appointment Management</h3></div>
+                        <ul>
+                            <li>Appointment request form</li>
+                            <li>Preferred date and time selection</li>
+                            <li>Consultation details</li>
+                            <li>Request confirmation screen</li>
+                            <li>Staff review and decision interface</li>
+                        </ul>
+                    </article>
+                    <article class="beauty-scope-card">
+                        <div class="beauty-scope-heading"><i class="fas fa-chart-line"></i><h3>Admin Dashboard</h3></div>
+                        <ul>
+                            <li>Dashboard overview</li>
+                            <li>Product and inventory information</li>
+                            <li>Order management</li>
+                            <li>Customer management</li>
+                            <li>Appointment request management</li>
+                            <li>Sales overview</li>
+                        </ul>
+                    </article>
+                    <article class="beauty-scope-card">
+                        <div class="beauty-scope-heading"><i class="fas fa-file-alt"></i><h3>BA Documentation</h3></div>
+                        <ul>
+                            <li>Business and system requirements</li>
+                            <li>Stakeholder analysis</li>
+                            <li>Use case diagram and specifications</li>
+                            <li>Activity diagrams and business rules</li>
+                            <li>ER diagram and MoSCoW prioritization</li>
+                            <li>Requirements traceability</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+
+            <div class="block">
+                <span class="beauty-section-label">08 / EXCLUSIONS</span>
+                <h2>Out of Scope</h2>
+                <div class="beauty-exclusion-list">
+                    <p><i class="fas fa-ban"></i> Real payment gateway integration</p>
+                    <p><i class="fas fa-ban"></i> Live inventory synchronization</p>
+                    <p><i class="fas fa-ban"></i> Actual order fulfilment and delivery management</p>
+                    <p><i class="fas fa-ban"></i> Automated email and SMS notifications</p>
+                    <p><i class="fas fa-ban"></i> Live appointment scheduling integration</p>
+                    <p><i class="fas fa-ban"></i> Production database, backend development and deployment</p>
+                </div>
+                <p class="beauty-note">
+                    The excluded capabilities may be represented as screens or simulated
+                    interactions in the prototype, but they will not operate as real services.
+                </p>
+            </div>
+
+            <div class="block">
+                <span class="beauty-section-label">09 / PROJECT CONDITIONS</span>
+                <h2>Assumptions and Constraints</h2>
+                <table class="ba-table">
+                    <thead><tr><th>Type</th><th>Description</th></tr></thead>
+                    <tbody>
+                        <tr><td>Assumption</td><td>Beauty Bridal operates a physical bridal boutique.</td></tr>
+                        <tr><td>Assumption</td><td>Customers can purchase products online and in-store.</td></tr>
+                        <tr><td>Assumption</td><td>Staff review appointment requests and make approval decisions.</td></tr>
+                        <tr><td>Assumption</td><td>Administrators maintain product information and availability.</td></tr>
+                        <tr><td>Constraint</td><td>The deliverable is limited to BA documentation and a UI/UX prototype.</td></tr>
+                        <tr><td>Constraint</td><td>No real payment, inventory or booking integrations will be developed.</td></tr>
+                        <tr><td>Constraint</td><td>Prototype data will be illustrative rather than live business data.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="block">
+                <span class="beauty-section-label">10 / DELIVERABLES</span>
+                <h2>Expected Project Deliverables</h2>
+                <div class="beauty-deliverables">
+                    <span><i class="fas fa-check-circle"></i> Business case and project overview</span>
+                    <span><i class="fas fa-check-circle"></i> Stakeholder analysis</span>
+                    <span><i class="fas fa-check-circle"></i> Business and system requirements</span>
+                    <span><i class="fas fa-check-circle"></i> MoSCoW prioritization</span>
+                    <span><i class="fas fa-check-circle"></i> Use case diagram and specifications</span>
+                    <span><i class="fas fa-check-circle"></i> AS-IS and TO-BE process models</span>
+                    <span><i class="fas fa-check-circle"></i> ER diagram and business rules</span>
+                    <span><i class="fas fa-check-circle"></i> Stitch AI UI/UX prototype</span>
+                    <span><i class="fas fa-check-circle"></i> Requirements traceability and prototype validation</span>
+                </div>
+            </div>
+
+            
+<!-- ==========================================
+     PHASE 2 - STAKEHOLDER ANALYSIS
+========================================== -->
+
+<div class="block">
+    <span class="beauty-section-label">11 / PHASE 02</span>
+    <h2>Stakeholder Analysis</h2>
+
+    <p>
+        Stakeholder analysis identifies the individuals and groups
+        who influence or are affected by the proposed Beauty Bridal
+        platform. Understanding their interests, responsibilities
+        and expectations helps ensure that the proposed solution
+        addresses relevant business and user needs.
+    </p>
+
+    <div class="beauty-callout">
+        <i class="fas fa-bullseye"></i>
+        <p>
+            <strong>Purpose:</strong>
+            Identify key stakeholders, understand their expectations
+            and determine their involvement throughout the project.
+        </p>
+    </div>
+</div>
+
+<!-- STAKEHOLDER IDENTIFICATION -->
+
+<div class="block">
+    <span class="beauty-section-label">12 / IDENTIFICATION</span>
+    <h2>Identified Stakeholders</h2>
+
+    <h3 class="beauty-subheading">External Stakeholders</h3>
+
+    <div class="table-responsive">
+        <table class="ba-table stakeholder-table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Stakeholder</th>
+                    <th>Category</th>
+                    <th>Main Responsibility / Interest</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>SH-01</td>
+                    <td>Brides</td>
+                    <td>Primary Customer</td>
+                    <td>Explore bridal products, make purchases and request consultations.</td>
+                </tr>
+                <tr>
+                    <td>SH-02</td>
+                    <td>Wedding Planners</td>
+                    <td>Primary Customer</td>
+                    <td>Browse products for clients, explore suitable options and coordinate consultations.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h3 class="beauty-subheading">Internal Stakeholders</h3>
+
+    <div class="table-responsive">
+        <table class="ba-table stakeholder-table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Stakeholder</th>
+                    <th>Category</th>
+                    <th>Main Responsibility / Interest</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>SH-03</td>
+                    <td>Business Owner</td>
+                    <td>Decision-maker</td>
+                    <td>Define business goals and approve major business decisions.</td>
+                </tr>
+                <tr>
+                    <td>SH-04</td>
+                    <td>Boutique Manager</td>
+                    <td>Management</td>
+                    <td>Oversee products, orders, appointments and boutique operations.</td>
+                </tr>
+                <tr>
+                    <td>SH-05</td>
+                    <td>Boutique Staff</td>
+                    <td>Operational User</td>
+                    <td>Review appointment requests and assist customers.</td>
+                </tr>
+                <tr>
+                    <td>SH-06</td>
+                    <td>Inventory Staff</td>
+                    <td>Operational User</td>
+                    <td>Maintain product information and inventory availability.</td>
+                </tr>
+                <tr>
+                    <td>SH-07</td>
+                    <td>System Administrator</td>
+                    <td>Technical User</td>
+                    <td>Manage platform information, user accounts and system access.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h3 class="beauty-subheading">Project Stakeholder</h3>
+
+    <div class="table-responsive">
+        <table class="ba-table stakeholder-table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Stakeholder</th>
+                    <th>Category</th>
+                    <th>Main Responsibility / Interest</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>SH-08</td>
+                    <td>Project Analyst / Designer</td>
+                    <td>Project Team</td>
+                    <td>Analyse business needs, document requirements and design the proposed solution.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p class="beauty-note">
+        The project analyst / designer represents the project role
+        responsible for analysing and documenting the proposed system.
+    </p>
+</div>
+
+<!-- STAKEHOLDER REGISTER -->
+
+<div class="block">
+    <span class="beauty-section-label">13 / STAKEHOLDER REGISTER</span>
+    <h2>Stakeholder Register</h2>
+
+    <p>
+        The stakeholder register records the identified stakeholders,
+        their level of interest, influence and expected outcomes
+        from the proposed platform.
+    </p>
+
+    <div class="table-responsive">
+        <table class="ba-table stakeholder-table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Stakeholder</th>
+                    <th>Interest</th>
+                    <th>Influence</th>
+                    <th>Expectations</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>SH-01</td>
+                    <td>Brides</td>
+                    <td>High</td>
+                    <td>Medium</td>
+                    <td>Easy product browsing, purchasing and appointment requests.</td>
+                </tr>
+                <tr>
+                    <td>SH-02</td>
+                    <td>Wedding Planners</td>
+                    <td>High</td>
+                    <td>Medium</td>
+                    <td>Efficient product discovery and coordination for clients.</td>
+                </tr>
+                <tr>
+                    <td>SH-03</td>
+                    <td>Business Owner</td>
+                    <td>High</td>
+                    <td>High</td>
+                    <td>Business objectives, customer satisfaction and operational visibility.</td>
+                </tr>
+                <tr>
+                    <td>SH-04</td>
+                    <td>Boutique Manager</td>
+                    <td>High</td>
+                    <td>High</td>
+                    <td>Effective management of products, orders and appointments.</td>
+                </tr>
+                <tr>
+                    <td>SH-05</td>
+                    <td>Boutique Staff</td>
+                    <td>High</td>
+                    <td>Medium</td>
+                    <td>Simple appointment review and customer management interfaces.</td>
+                </tr>
+                <tr>
+                    <td>SH-06</td>
+                    <td>Inventory Staff</td>
+                    <td>High</td>
+                    <td>Medium</td>
+                    <td>Accurate product and stock information management.</td>
+                </tr>
+                <tr>
+                    <td>SH-07</td>
+                    <td>System Administrator</td>
+                    <td>Medium</td>
+                    <td>High</td>
+                    <td>Secure access and manageable system administration.</td>
+                </tr>
+                <tr>
+                    <td>SH-08</td>
+                    <td>Project Analyst / Designer</td>
+                    <td>High</td>
+                    <td>High</td>
+                    <td>Clear requirements, stakeholder feedback and prototype validation.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p class="beauty-note">
+        Interest and influence levels represent initial assessments
+        and should be validated during stakeholder engagement.
+    </p>
+</div>
+
+<!-- ROLES AND RESPONSIBILITIES -->
+
+<div class="block">
+    <span class="beauty-section-label">14 / RESPONSIBILITIES</span>
+    <h2>Stakeholder Roles and Responsibilities</h2>
+
+    <div class="table-responsive">
+        <table class="ba-table">
+            <thead>
+                <tr>
+                    <th>Stakeholder</th>
+                    <th>Proposed Responsibilities</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Brides</td>
+                    <td>Register, browse products, place orders and request consultations.</td>
+                </tr>
+                <tr>
+                    <td>Wedding Planners</td>
+                    <td>Browse products, identify suitable options and coordinate consultations.</td>
+                </tr>
+                <tr>
+                    <td>Business Owner</td>
+                    <td>Approve business requirements and major project decisions.</td>
+                </tr>
+                <tr>
+                    <td>Boutique Manager</td>
+                    <td>Supervise staff and oversee boutique operations.</td>
+                </tr>
+                <tr>
+                    <td>Boutique Staff</td>
+                    <td>Review, approve or reject appointment requests.</td>
+                </tr>
+                <tr>
+                    <td>Inventory Staff</td>
+                    <td>Add and update product and availability information.</td>
+                </tr>
+                <tr>
+                    <td>System Administrator</td>
+                    <td>Manage accounts, permissions and platform configuration.</td>
+                </tr>
+                <tr>
+                    <td>Project Analyst / Designer</td>
+                    <td>Elicit, analyse, document and validate requirements and design the prototype.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- STAKEHOLDER EXPECTATIONS -->
+
+<div class="block">
+    <span class="beauty-section-label">15 / EXPECTATIONS</span>
+    <h2>Stakeholder Expectations</h2>
+
+    <div class="beauty-stakeholder-grid">
+
+        <article class="beauty-stakeholder-card">
+            <i class="fas fa-heart"></i>
+            <h3>Brides</h3>
+            <ul>
+                <li>Attractive and easy-to-use product catalogue.</li>
+                <li>Clear product descriptions and images.</li>
+                <li>Convenient online shopping.</li>
+                <li>Easy boutique appointment requests.</li>
+            </ul>
+        </article>
+
+        <article class="beauty-stakeholder-card">
+            <i class="fas fa-briefcase"></i>
+            <h3>Wedding Planners</h3>
+            <ul>
+                <li>Convenient product discovery.</li>
+                <li>Access to relevant product information.</li>
+                <li>Ability to coordinate consultations.</li>
+            </ul>
+        </article>
+
+        <article class="beauty-stakeholder-card">
+            <i class="fas fa-store"></i>
+            <h3>Business Owner &amp; Manager</h3>
+            <ul>
+                <li>Centralized business information.</li>
+                <li>Visibility into orders and appointments.</li>
+                <li>Improved operational coordination.</li>
+            </ul>
+        </article>
+
+        <article class="beauty-stakeholder-card">
+            <i class="fas fa-users"></i>
+            <h3>Boutique &amp; Inventory Staff</h3>
+            <ul>
+                <li>Simple administrative interfaces.</li>
+                <li>Easy appointment management.</li>
+                <li>Convenient product and inventory updates.</li>
+            </ul>
+        </article>
+
+    </div>
+
+    <div class="beauty-callout">
+        <i class="fas fa-lightbulb"></i>
+        <p>
+            <strong>BA observation:</strong>
+            Brides and wedding planners are separate customer groups.
+            Their needs may differ because wedding planners may browse
+            and coordinate products on behalf of multiple clients.
+            These differences should be explored during requirements
+            elicitation.
+        </p>
+    </div>
+</div>
+
+<!-- NEXT PHASE -->
+
+<div class="beauty-next-phase">
+    <span class="beauty-section-label">NEXT DELIVERABLE</span>
+    <h2>Power–Interest Matrix</h2>
+    <p>
+        Classify stakeholders according to their influence and interest
+        to determine the appropriate engagement and communication
+        strategies throughout the project.
+    </p>
+    <span class="beauty-next-status">Coming next</span>
+</div>
+
+
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>Beauty Bridal | Business Analysis &amp; UI/UX Case Study</p>
+            <p>Designed and documented as a portfolio project.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
